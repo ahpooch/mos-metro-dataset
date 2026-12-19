@@ -1,0 +1,5 @@
+# Byte-identity of data/mos-metro-dataset.json is a product property (SHA-256 in
+# check.mjs --hash and the vendoring rule in docs/DATA-CONTRACT.md). Force LF endings
+# in the working copy on every platform so a clone's bytes match the build's bytes,
+# regardless of core.autocrlf.
+* text=auto eol=lf

@@ -1,0 +1,10 @@
+{
+  "note": "Manual correspondences for the case when a station + line pair from dataset 1488 is not found in dataset 624 and is not covered by the automation of dataset 63026 (stations without their own entrances). As of 19.12.2026 dataset 63026 covers all four such cases, so the list is empty. The aliasOf field holds the actual NameOfStation and Line values from dataset 624.",
+  "schema": {
+    "station": "station name as in dataset 1488",
+    "line": "line name as in dataset 1488",
+    "aliasOf": { "station": "NameOfStation from dataset 624", "line": "Line from dataset 624" },
+    "reason": "why the pair matches"
+  },
+  "aliases": []
+}

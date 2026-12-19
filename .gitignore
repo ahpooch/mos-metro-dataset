@@ -1,0 +1,15 @@
+# Secret: API key for the data.mos.ru open-data portal
+.env
+
+# Local history export from a re-init; never belongs to the project
+*.bundle
+
+# Tooling
+node_modules/
+
+# IDE noise
+.vscode/
+
+# System junk
+Thumbs.db
+.DS_Store

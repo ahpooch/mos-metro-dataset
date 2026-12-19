@@ -1,0 +1,23 @@
+{
+  "note": "Coordinates distinguish neither ring lines nor branches. Ring lines are listed in rings — for them the route closes and is computed as a cycle. Branches are described in branches: from is the station where the branch leaves, to is where it returns to the mainline (a terminal branch has no to field); stations are the stations of the branch in travel order from from to to. The order inside a branch is set by hand because straight-line distance does not recover it (the branch stations do not lie along the branch), while the order of the mainline is still computed by geometry. The from and to stations stay in the mainline as well. Names are exactly as in dataset 1488.",
+  "rings": ["5", "11", "14"],
+  "branches": [
+    {
+      "number": "2",
+      "line": "Замоскворецкая линия",
+      "id": "alma-atinckaya",
+      "from": "Царицыно",
+      "stations": ["Алма-Атинская"],
+      "note": "Terminal branch: trains reverse at Алма-Атинская, there is no return junction."
+    },
+    {
+      "number": "4",
+      "line": "Филёвская линия",
+      "id": "4a",
+      "from": "Кутузовская",
+      "to": "Киевская",
+      "stations": ["Москва-Сити", "Деловой центр"],
+      "note": "Parallel section, listed in the sources as line 4A: Кутузовская › Москва-Сити (formerly Международная) › Деловой центр (formerly Выставочная) › Киевская. The order is confirmed by the line station list; the neighbors of Деловой центр are Киевская and Москва-Сити, that is the junction is on the Киевская side, not the Кунцевская one."
+    }
+  ]
+}

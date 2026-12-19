@@ -1,0 +1,6302 @@
+{
+  "caption": "Станции Московского метрополитена",
+  "columns": [
+    {
+      "name": "system_object_id",
+      "type": "STRING"
+    },
+    {
+      "name": "signature_date",
+      "type": "DATE"
+    },
+    {
+      "name": "ID",
+      "type": "INTEGER"
+    },
+    {
+      "name": "Station",
+      "type": "STRING"
+    },
+    {
+      "name": "Line",
+      "type": "DICTIONARY"
+    },
+    {
+      "name": "AdmArea",
+      "type": "DICTIONARY"
+    },
+    {
+      "name": "District",
+      "type": "DICTIONARY"
+    },
+    {
+      "name": "MCDStation",
+      "type": "LINK"
+    },
+    {
+      "name": "AeroexpressStation",
+      "type": "LINK"
+    },
+    {
+      "name": "RailwayStation",
+      "type": "LINK"
+    },
+    {
+      "name": "RailwayTerminal",
+      "type": "LINK"
+    },
+    {
+      "name": "ObjectStatus",
+      "type": "DICTIONARY"
+    },
+    {
+      "name": "RouteIcon",
+      "type": "FILE"
+    },
+    {
+      "name": "global_id",
+      "type": "INTEGER"
+    }
+  ],
+  "containsGeodata": false,
+  "datasetId": 1488,
+  "fetchedAt": "2026-12-18T22:09:27.348Z",
+  "itemsCount": 314,
+  "role": "stations",
+  "rows": [
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Замоскворечье",
+        "ID": 136,
+        "Line": "Калининская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "5f8f80b9-07e2-4e22-b90e-7472db133516",
+        "Station": "Третьяковская",
+        "global_id": 58701962
+      },
+      "Number": 1,
+      "global_id": 58701962
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Северное Медведково",
+        "ID": 86,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "47d0fdeb-d82f-443c-b37a-6816beacf015",
+        "Station": "Медведково",
+        "global_id": 58701963
+      },
+      "Number": 2,
+      "global_id": 58701963
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Измайлово",
+        "ID": 41,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "6a67255d-e138-4bc9-b78e-e7f1d45f05be",
+        "Station": "Первомайская",
+        "global_id": 58701964
+      },
+      "Number": 3,
+      "global_id": 58701964
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "Обручевский район",
+        "ID": 104,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "105abc4b-2cca-44ff-9430-6f109267658e",
+        "Station": "Калужская",
+        "global_id": 58701965
+      },
+      "Number": 4,
+      "global_id": 58701965
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Зюзино",
+        "ID": 251,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "0e9cd093-03ed-482e-b24e-8d097d96402c",
+        "Station": "Каховская",
+        "global_id": 58701966
+      },
+      "Number": 5,
+      "global_id": 58701966
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Южное Бутово",
+        "ID": 184,
+        "Line": "Бутовская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "fa89268b-d14a-4346-b1a2-9016a21e45dc",
+        "Station": "Бульвар адмирала Ушакова",
+        "global_id": 58701967
+      },
+      "Number": 6,
+      "global_id": 58701967
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508979807,
+          "value": "Павелецкий вокзал"
+        },
+        "District": "район Замоскворечье",
+        "ID": 28,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1272850186,
+          "value": "Павелецкий вокзал"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058615635,
+          "value": "Павелецкий"
+        },
+        "RouteIcon": "51709099-0056-4bff-bce7-37cc16b7304a",
+        "Station": "Павелецкая",
+        "global_id": 58701968
+      },
+      "Number": 7,
+      "global_id": 58701968
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Кузьминки",
+        "ID": 172,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "c6846de6-390f-4914-b645-4679aeadaeb6",
+        "Station": "Волжская",
+        "global_id": 58701969
+      },
+      "Number": 8,
+      "global_id": 58701969
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "Донской район",
+        "ID": 99,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "e0e56b53-caa1-4608-beae-0263fbc375c3",
+        "Station": "Шаболовская",
+        "global_id": 58701970
+      },
+      "Number": 9,
+      "global_id": 58701970
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Арбат",
+        "ID": 221,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "строится",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "edcf1c7d-ffe5-41e2-bb29-5f03805cd202",
+        "Station": "Плющиха",
+        "global_id": 58701971
+      },
+      "Number": 10,
+      "global_id": 58701971
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тимирязевский район",
+        "ID": 142,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": {
+          "global_id": 1058907003,
+          "value": "Тимирязевская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132046986,
+          "value": "Тимирязевская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "8491783a-28e1-47fc-bef5-8b39a3754053",
+        "Station": "Тимирязевская",
+        "global_id": 58701972
+      },
+      "Number": 11,
+      "global_id": 58701972
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Останкинский район",
+        "ID": 90,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "dbf2a3ef-fb1d-4cc4-a834-46295c1ed4c1",
+        "Station": "ВДНХ",
+        "global_id": 58701973
+      },
+      "Number": 12,
+      "global_id": 58701973
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 31,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "4e15e36f-9bce-4fe0-9fc2-35d7da4d1cbe",
+        "Station": "Тверская",
+        "global_id": 58701974
+      },
+      "Number": 13,
+      "global_id": 58701974
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Бутырский район",
+        "ID": 208,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "b0b5b7a9-9d41-4a9e-8347-f369e966c046",
+        "Station": "Фонвизинская",
+        "global_id": 58701975
+      },
+      "Number": 14,
+      "global_id": 58701975
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "Обручевский район",
+        "ID": 249,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "1d7a1b8c-174f-4ff8-aebf-fb02020c337f",
+        "Station": "Воронцовская",
+        "global_id": 58701976
+      },
+      "Number": 15,
+      "global_id": 58701976
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Бутырский район",
+        "ID": 143,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": {
+          "global_id": 1058996666,
+          "value": "Дмитровская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155396,
+          "value": "Дмитровская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "f7c5cebd-c4e5-4996-ab3b-0ee6d83d143c",
+        "Station": "Дмитровская",
+        "global_id": 58701978
+      },
+      "Number": 16,
+      "global_id": 58701978
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Черёмушки",
+        "ID": 103,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "5c8c356a-181e-47d6-a246-3dd9d9b7e44c",
+        "Station": "Новые Черёмушки",
+        "global_id": 58701979
+      },
+      "Number": 17,
+      "global_id": 58701979
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 119,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "c2445968-0122-492d-b987-eff0a692a355",
+        "Station": "Пушкинская",
+        "global_id": 58701981
+      },
+      "Number": 18,
+      "global_id": 58701981
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 32,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "e01bdb79-59fb-41fb-b945-e5439b21c6db",
+        "Station": "Маяковская",
+        "global_id": 58701982
+      },
+      "Number": 19,
+      "global_id": 58701982
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Нижегородский район",
+        "ID": 231,
+        "Line": "Некрасовская линия",
+        "MCDStation": {
+          "global_id": 2616714661,
+          "value": "Нижегородская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155557,
+          "value": "Нижегородская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "c508c0bf-6d67-496c-9c80-38e2051afa63",
+        "Station": "Нижегородская",
+        "global_id": 58701983
+      },
+      "Number": 20,
+      "global_id": 58701983
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Свиблово",
+        "ID": 89,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "7c20f8c9-a28d-45a2-818f-5ce6f19609c2",
+        "Station": "Ботанический сад",
+        "global_id": 58701984
+      },
+      "Number": 21,
+      "global_id": 58701984
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Нижегородский район",
+        "ID": 256,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": {
+          "global_id": 2616714661,
+          "value": "Нижегородская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155557,
+          "value": "Нижегородская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "cb0458b8-cb4c-4b98-88f3-54616d2a155c",
+        "Station": "Нижегородская",
+        "global_id": 58701985
+      },
+      "Number": 22,
+      "global_id": 58701985
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508985008,
+          "value": "Белорусский вокзал"
+        },
+        "District": "Тверской район",
+        "ID": 33,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": {
+          "global_id": 2616708142,
+          "value": "Белорусская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 2616731767,
+          "value": "Белорусская"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058611508,
+          "value": "Белорусский"
+        },
+        "RouteIcon": "54596c13-3326-47c0-9863-6e64e5f40346",
+        "Station": "Белорусская",
+        "global_id": 58701986
+      },
+      "Number": 23,
+      "global_id": 58701986
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Зябликово",
+        "ID": 20,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "0b7735f7-a2b0-483e-bdbb-5f3f5d33e65c",
+        "Station": "Красногвардейская",
+        "global_id": 58701988
+      },
+      "Number": 24,
+      "global_id": 58701988
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Красносельский район",
+        "ID": 6,
+        "Line": "Сокольническая линия",
+        "MCDStation": {
+          "global_id": 1059233585,
+          "value": "Площадь трёх вокзалов"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155426,
+          "value": "Ленинградский вокзал"
+        },
+        "RailwayTerminal": [
+          {
+            "global_id": 1058613060,
+            "value": "Ленинградский"
+          },
+          {
+            "global_id": 1058611738,
+            "value": "Казанский"
+          }
+        ],
+        "RouteIcon": "ac945f88-82e2-4f32-a86b-b10e4830a3a0",
+        "Station": "Комсомольская",
+        "global_id": 58701989
+      },
+      "Number": 25,
+      "global_id": 58701989
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "Нагорный район",
+        "ID": 152,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155490,
+          "value": "Нагатинская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "5b9061f0-7a87-49d8-aae9-e34b75c6315e",
+        "Station": "Нагатинская",
+        "global_id": 58701990
+      },
+      "Number": 26,
+      "global_id": 58701990
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Бибирево",
+        "ID": 137,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "0bf12267-20c0-4b4c-9180-7f9039ed6daa",
+        "Station": "Алтуфьево",
+        "global_id": 58701991
+      },
+      "Number": 27,
+      "global_id": 58701991
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Ново-Переделкино",
+        "ID": 268,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "4439dfca-c95c-4f76-82b2-b0756ef530bb",
+        "Station": "Новопеределкино",
+        "global_id": 58701992
+      },
+      "Number": 28,
+      "global_id": 58701992
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "Даниловский район",
+        "ID": 27,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "61b60fca-2d04-48ba-b433-2e0ade073e41",
+        "Station": "Автозаводская",
+        "global_id": 58701993
+      },
+      "Number": 29,
+      "global_id": 58701993
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Дорогомилово",
+        "ID": 220,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "строится",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "f7c0e633-ec0e-4497-8aaa-78d847a33f21",
+        "Station": "Дорогомиловская",
+        "global_id": 58701994
+      },
+      "Number": 30,
+      "global_id": 58701994
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Текстильщики",
+        "ID": 125,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": {
+          "global_id": 1059235328,
+          "value": "Текстильщики"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155413,
+          "value": "Текстильщики"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "e977b36a-b145-4ff9-a640-2de9915228ae",
+        "Station": "Текстильщики",
+        "global_id": 58701995
+      },
+      "Number": 31,
+      "global_id": 58701995
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Южнопортовый район",
+        "ID": 170,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "11244e40-3dbc-473e-8787-535cfe9e78f1",
+        "Station": "Кожуховская",
+        "global_id": 58701996
+      },
+      "Number": 32,
+      "global_id": 58701996
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Марьино",
+        "ID": 175,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "7f9aeb2a-41bb-483b-bb60-8d16112900c4",
+        "Station": "Марьино",
+        "global_id": 58701997
+      },
+      "Number": 33,
+      "global_id": 58701997
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508979807,
+          "value": "Павелецкий вокзал"
+        },
+        "District": "район Замоскворечье",
+        "ID": 77,
+        "Line": "Кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1272850186,
+          "value": "Павелецкий вокзал"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058615635,
+          "value": "Павелецкий"
+        },
+        "RouteIcon": "2375149a-1982-439c-a8cb-37b675b884ed",
+        "Station": "Павелецкая",
+        "global_id": 58701998
+      },
+      "Number": 34,
+      "global_id": 58701998
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Преображенское",
+        "ID": 3,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "e4bae43f-1ba6-4eec-9390-a5da44728530",
+        "Station": "Преображенская площадь",
+        "global_id": 58701999
+      },
+      "Number": 35,
+      "global_id": 58701999
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 82,
+        "Line": "Кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "a83ed1c1-18d8-4d88-872a-45594f983470",
+        "Station": "Новослободская",
+        "global_id": 58702000
+      },
+      "Number": 36,
+      "global_id": 58702000
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508985884,
+          "value": "Фили"
+        },
+        "District": "район Филёвский Парк",
+        "ID": 65,
+        "Line": "Филёвская линия",
+        "MCDStation": {
+          "global_id": 1058903042,
+          "value": "Фили"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155388,
+          "value": "Фили"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "205562d1-00cc-4de3-b4c7-cd16e96f8a81",
+        "Station": "Фили",
+        "global_id": 58702001
+      },
+      "Number": 37,
+      "global_id": 58702001
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508986102,
+          "value": "Кунцевская"
+        },
+        "District": "район Кунцево",
+        "ID": 244,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": {
+          "global_id": 1058901824,
+          "value": "Кунцевская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155392,
+          "value": "Кунцевская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "dc309c03-080f-47a9-8dc9-2971e44353fa",
+        "Station": "Кунцевская",
+        "global_id": 58702002
+      },
+      "Number": 38,
+      "global_id": 58702002
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Орехово-Борисово Южное",
+        "ID": 21,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "af607a42-a48d-4661-b201-eefa37fd9d63",
+        "Station": "Домодедовская",
+        "global_id": 58702003
+      },
+      "Number": 39,
+      "global_id": 58702003
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хорошёво-Мнёвники",
+        "ID": 242,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "b9232298-2d71-4b4c-887b-6d8462814f63",
+        "Station": "Мнёвники",
+        "global_id": 58702004
+      },
+      "Number": 40,
+      "global_id": 58702004
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 10,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "265c92b7-aa66-4221-a192-e9b044b1f965",
+        "Station": "Охотный ряд",
+        "global_id": 58702005
+      },
+      "Number": 41,
+      "global_id": 58702005
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Новокосино",
+        "ID": 129,
+        "Line": "Калининская линия",
+        "MCDStation": {
+          "global_id": 2616718100,
+          "value": "Реутов"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "1cd47dfc-d9b2-4140-ad0c-2e709a1207a5",
+        "Station": "Новокосино",
+        "global_id": 58702006
+      },
+      "Number": 42,
+      "global_id": 58702006
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Басманный район",
+        "ID": 79,
+        "Line": "Кольцевая линия",
+        "MCDStation": {
+          "global_id": 1059233904,
+          "value": "Курская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155409,
+          "value": "Курская"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058614652,
+          "value": "Курский"
+        },
+        "RouteIcon": "5b798d08-1c94-4431-aa19-6a09e5a4eeb6",
+        "Station": "Курская",
+        "global_id": 58702007
+      },
+      "Number": 43,
+      "global_id": 58702007
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Косино-Ухтомский",
+        "ID": 228,
+        "Line": "Некрасовская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "cc20d282-6309-4f12-acbb-81027730f367",
+        "Station": "Лухмановская",
+        "global_id": 58702008
+      },
+      "Number": 44,
+      "global_id": 58702008
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 163,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "54aaac71-34fb-482f-95bd-952957c1f9c1",
+        "Station": "Достоевская",
+        "global_id": 58702009
+      },
+      "Number": 45,
+      "global_id": 58702009
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508985132,
+          "value": "Тестовская"
+        },
+        "District": "Пресненский район",
+        "ID": 73,
+        "Line": "Филёвская линия",
+        "MCDStation": {
+          "global_id": 1058903381,
+          "value": "Тестовская (Москва-Сити)"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155494,
+          "value": "Тестовская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "7c8c0139-03e7-468a-ae24-14324932ed8d",
+        "Station": "Москва-Сити",
+        "global_id": 58702011
+      },
+      "Number": 46,
+      "global_id": 58702011
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Зябликово",
+        "ID": 176,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "5724b958-24a2-4922-b839-bf5d069bc7ec",
+        "Station": "Борисово",
+        "global_id": 58702012
+      },
+      "Number": 47,
+      "global_id": 58702012
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1721303669,
+          "value": "Беговая"
+        },
+        "District": "Пресненский район",
+        "ID": 116,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": {
+          "global_id": 1058905211,
+          "value": "Беговая"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155386,
+          "value": "Беговая"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "c36a02fc-4452-4896-9ccb-f8c1365dee10",
+        "Station": "Беговая",
+        "global_id": 58702014
+      },
+      "Number": 48,
+      "global_id": 58702014
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хорошёво-Мнёвники",
+        "ID": 243,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "5ef045e6-7554-4e7a-a028-2acb00ebe5d7",
+        "Station": "Терехово",
+        "global_id": 58702015
+      },
+      "Number": 49,
+      "global_id": 58702015
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Замоскворечье",
+        "ID": 222,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "строится",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "40232bf8-9b5d-4b02-83b6-282cbd2939d4",
+        "Station": "Третьяковская",
+        "global_id": 58702016
+      },
+      "Number": 50,
+      "global_id": 58702016
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508984420,
+          "value": "Савёловская"
+        },
+        "District": "Бутырский район",
+        "ID": 144,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": {
+          "global_id": 1058906777,
+          "value": "Савёловская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132046977,
+          "value": "Савёловская"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058615229,
+          "value": "Савёловский"
+        },
+        "RouteIcon": "12cd6c70-8f7f-404a-b856-1199af4c4b34",
+        "Station": "Савёловская",
+        "global_id": 58702017
+      },
+      "Number": 51,
+      "global_id": 58702017
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Митино",
+        "ID": 59,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": {
+          "global_id": 1058982846,
+          "value": "Волоколамская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155513,
+          "value": "Волоколамская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "e99a9e22-1236-4235-9c6a-45a5f91e6d0f",
+        "Station": "Волоколамская",
+        "global_id": 58702018
+      },
+      "Number": 52,
+      "global_id": 58702018
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Дорогомилово",
+        "ID": 218,
+        "Line": "Солнцевская линия",
+        "MCDStation": {
+          "global_id": 2616702382,
+          "value": "Поклонная"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155563,
+          "value": "Поклонная"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "68da67cc-48af-4e60-8d1f-c5203b4decec",
+        "Station": "Парк Победы",
+        "global_id": 58702019
+      },
+      "Number": 53,
+      "global_id": 58702019
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Чертаново Северное",
+        "ID": 156,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "70bc6ba4-2617-4fac-8a2c-e8ef50c1918e",
+        "Station": "Чертановская",
+        "global_id": 58702020
+      },
+      "Number": 54,
+      "global_id": 58702020
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Дорогомилово",
+        "ID": 52,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": {
+          "global_id": 2616702382,
+          "value": "Поклонная"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155563,
+          "value": "Поклонная"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "1913601d-2f84-487f-a929-6bd921e4c78c",
+        "Station": "Парк Победы",
+        "global_id": 58702021
+      },
+      "Number": 55,
+      "global_id": 58702021
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Фили-Давыдково",
+        "ID": 63,
+        "Line": "Филёвская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "abf1a809-6271-4a7c-b617-a2c8b970f739",
+        "Station": "Филёвский парк",
+        "global_id": 58702022
+      },
+      "Number": 56,
+      "global_id": 58702022
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хамовники",
+        "ID": 14,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "75d9f1a0-fdcb-4795-b971-f2f4f392c447",
+        "Station": "Фрунзенская",
+        "global_id": 58702023
+      },
+      "Number": 57,
+      "global_id": 58702023
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Мещанский район",
+        "ID": 120,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "05648859-2a32-4505-8b59-f52603de1bd0",
+        "Station": "Кузнецкий мост",
+        "global_id": 58702024
+      },
+      "Number": 58,
+      "global_id": 58702024
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 9,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "68caee93-c18b-4385-b94b-c4ab18023b9c",
+        "Station": "Лубянка",
+        "global_id": 58702025
+      },
+      "Number": 59,
+      "global_id": 58702025
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "Головинский район",
+        "ID": 38,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "0f58aab6-0dfe-4db6-873d-1ed4213bf68f",
+        "Station": "Водный стадион",
+        "global_id": 58702027
+      },
+      "Number": 60,
+      "global_id": 58702027
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Пресненский район",
+        "ID": 117,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "521a4077-bf01-4168-af0a-cffe29c31ad0",
+        "Station": "Улица 1905 года",
+        "global_id": 58702028
+      },
+      "Number": 61,
+      "global_id": 58702028
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Раменки",
+        "ID": 224,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "3a6a1a48-2ef2-4ac9-9bf7-b68ffa17351f",
+        "Station": "Ломоносовский проспект",
+        "global_id": 58702029
+      },
+      "Number": 62,
+      "global_id": 58702029
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Таганский район",
+        "ID": 135,
+        "Line": "Калининская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "dafce982-48db-4bf6-9578-cfd317f640fe",
+        "Station": "Марксистская",
+        "global_id": 58702030
+      },
+      "Number": 63,
+      "global_id": 58702030
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Ново-Переделкино",
+        "ID": 267,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "a2d29524-21d2-4968-9858-2190c4ba7932",
+        "Station": "Боровское шоссе",
+        "global_id": 58702031
+      },
+      "Number": 64,
+      "global_id": 58702031
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Измайлово",
+        "ID": 43,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "57b287da-e4d7-4d19-8835-759a408e47d3",
+        "Station": "Партизанская",
+        "global_id": 58702032
+      },
+      "Number": 65,
+      "global_id": 58702032
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Чертаново Южное",
+        "ID": 159,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "cbefeebb-3533-4ec2-a9de-defd265bf837",
+        "Station": "Улица академика Янгеля",
+        "global_id": 58702033
+      },
+      "Number": 66,
+      "global_id": 58702033
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Пресненский район",
+        "ID": 84,
+        "Line": "Кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "ea052c6e-e17e-454e-aa51-1b2df9792a55",
+        "Station": "Краснопресненская",
+        "global_id": 58702034
+      },
+      "Number": 67,
+      "global_id": 58702034
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Лефортово",
+        "ID": 230,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": {
+          "global_id": 2608948139,
+          "value": "Авиамоторная"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155548,
+          "value": "Авиамоторная"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "05740e6e-1a88-4281-8071-f396ec20b40e",
+        "Station": "Авиамоторная",
+        "global_id": 58702035
+      },
+      "Number": 68,
+      "global_id": 58702035
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Басманный район",
+        "ID": 166,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": {
+          "global_id": 2616712938,
+          "value": "Курская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155409,
+          "value": "Курская"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058614652,
+          "value": "Курский"
+        },
+        "RouteIcon": "00189da0-37d7-4442-824d-69e333f6b212",
+        "Station": "Чкаловская",
+        "global_id": 58702036
+      },
+      "Number": 69,
+      "global_id": 58702036
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "Даниловский район",
+        "ID": 151,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155583,
+          "value": "Тульская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "5e1a5a8b-92b8-4101-9b1b-6099a80aef29",
+        "Station": "Тульская",
+        "global_id": 58702037
+      },
+      "Number": 70,
+      "global_id": 58702037
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Выхино-Жулебино",
+        "ID": 204,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": {
+          "global_id": 2608949026,
+          "value": "Косино"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155450,
+          "value": "Косино"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "011931db-8792-4fef-aa55-3c8ad5995f0b",
+        "Station": "Лермонтовский проспект",
+        "global_id": 58702038
+      },
+      "Number": 71,
+      "global_id": 58702038
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Покровское-Стрешнево",
+        "ID": 203,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "93e04d09-a8e3-44cc-95d4-c88d98877a2d",
+        "Station": "Спартак",
+        "global_id": 58702039
+      },
+      "Number": 72,
+      "global_id": 58702039
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Арбат",
+        "ID": 70,
+        "Line": "Филёвская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "432de59c-f2fd-4d2f-a99b-db6a65da6903",
+        "Station": "Арбатская",
+        "global_id": 58702040
+      },
+      "Number": 73,
+      "global_id": 58702040
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Чертаново Южное",
+        "ID": 160,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "a7a789e5-513c-42e4-aa1e-6d755dec26a1",
+        "Station": "Аннино",
+        "global_id": 58702041
+      },
+      "Number": 74,
+      "global_id": 58702041
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Зюзино",
+        "ID": 155,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "85a58162-641a-421b-a0dd-30b0506cd211",
+        "Station": "Севастопольская",
+        "global_id": 58702042
+      },
+      "Number": 75,
+      "global_id": 58702042
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "Академический район",
+        "ID": 102,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "9b0413d0-ed75-436e-b71d-4a6ad36a7fd9",
+        "Station": "Профсоюзная",
+        "global_id": 58702043
+      },
+      "Number": 76,
+      "global_id": 58702043
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Арбат",
+        "ID": 49,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "84cd00a9-9548-4cde-9bd7-ef1dc4bd0334",
+        "Station": "Арбатская",
+        "global_id": 58702044
+      },
+      "Number": 77,
+      "global_id": 58702044
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Южное Бутово",
+        "ID": 185,
+        "Line": "Бутовская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "e35dbb84-659a-483a-893c-496bd38c88f2",
+        "Station": "Улица Горчакова",
+        "global_id": 58702045
+      },
+      "Number": 78,
+      "global_id": 58702045
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Строгино",
+        "ID": 58,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "eeb2c42f-d498-4f92-b8a4-05244ec152e5",
+        "Station": "Мякинино",
+        "global_id": 58702046
+      },
+      "Number": 79,
+      "global_id": 58702046
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Якиманка",
+        "ID": 98,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "ceb60466-092f-4dec-bd70-f397e84d0743",
+        "Station": "Октябрьская",
+        "global_id": 58702047
+      },
+      "Number": 80,
+      "global_id": 58702047
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Фили-Давыдково",
+        "ID": 62,
+        "Line": "Филёвская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "d4c86ac4-3f22-4fec-80f6-9264b96b22cb",
+        "Station": "Пионерская",
+        "global_id": 58702048
+      },
+      "Number": 81,
+      "global_id": 58702048
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Таганский район",
+        "ID": 134,
+        "Line": "Калининская линия",
+        "MCDStation": {
+          "global_id": 1059234781,
+          "value": "Москва-Товарная"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "3e6b8886-356b-45f2-bac5-4a5a2c02c878",
+        "Station": "Площадь Ильича",
+        "global_id": 58702049
+      },
+      "Number": 82,
+      "global_id": 58702049
+    },
+    {
+      "Cells": {
+        "AdmArea": "Новомосковский административный округ",
+        "AeroexpressStation": null,
+        "District": "район Внуково",
+        "ID": 269,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "37eca17f-d27c-4035-8d61-bc70468032e9",
+        "Station": "Рассказовка",
+        "global_id": 58702050
+      },
+      "Number": 83,
+      "global_id": 58702050
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Нагатинский Затон",
+        "ID": 253,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "17726039-b2c9-4da4-a2f1-01fc2f12e693",
+        "Station": "Нагатинский Затон",
+        "global_id": 58702051
+      },
+      "Number": 84,
+      "global_id": 58702051
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Измайлово",
+        "ID": 42,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "4d35af0c-a8e0-48b3-8dea-c06c2516c560",
+        "Station": "Измайловская",
+        "global_id": 58702052
+      },
+      "Number": 85,
+      "global_id": 58702052
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Выхино-Жулебино",
+        "ID": 226,
+        "Line": "Некрасовская линия",
+        "MCDStation": {
+          "global_id": 2608949026,
+          "value": "Косино"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155450,
+          "value": "Косино"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "c02d0590-6bf8-47bc-bb5b-e4017b5fcf5e",
+        "Station": "Косино",
+        "global_id": 58702053
+      },
+      "Number": 86,
+      "global_id": 58702053
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Ясенево",
+        "ID": 215,
+        "Line": "Бутовская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "50be124b-b0ef-468a-9cf8-1578873ae0e0",
+        "Station": "Битцевский парк",
+        "global_id": 58702054
+      },
+      "Number": 87,
+      "global_id": 58702054
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Сокол",
+        "ID": 36,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "f447575f-3a7a-4970-8e1d-afb4e8c88130",
+        "Station": "Сокол",
+        "global_id": 58702055
+      },
+      "Number": 88,
+      "global_id": 58702055
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Мещанский район",
+        "ID": 261,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": {
+          "global_id": 1058999474,
+          "value": "Рижская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155428,
+          "value": "Рижская"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058611993,
+          "value": "Рижский"
+        },
+        "RouteIcon": "6c83bf6a-81d6-42df-8a85-97aa46002808",
+        "Station": "Рижская",
+        "global_id": 58702056
+      },
+      "Number": 89,
+      "global_id": 58702056
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Сокольники",
+        "ID": 260,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": {
+          "global_id": 2608947198,
+          "value": "Митьково"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "5b68e323-6c67-480d-8f3d-33fbb01f37d6",
+        "Station": "Сокольники",
+        "global_id": 58702057
+      },
+      "Number": 90,
+      "global_id": 58702057
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Арбат",
+        "ID": 69,
+        "Line": "Филёвская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "a7bf5856-c881-4d40-9d37-e77ce49741b8",
+        "Station": "Смоленская",
+        "global_id": 58702058
+      },
+      "Number": 91,
+      "global_id": 58702058
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хамовники",
+        "ID": 13,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "588bfef4-970e-40e6-86e2-b09462a474cd",
+        "Station": "Парк культуры",
+        "global_id": 58702060
+      },
+      "Number": 92,
+      "global_id": 58702060
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Раменки",
+        "ID": 263,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "76e73402-3935-4bba-a859-6f0985c9cb9a",
+        "Station": "Мичуринский проспект",
+        "global_id": 58702061
+      },
+      "Number": 93,
+      "global_id": 58702061
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Выхино-Жулебино",
+        "ID": 206,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "0cce9bed-db69-4c71-996e-d920afe672c2",
+        "Station": "Котельники",
+        "global_id": 58702062
+      },
+      "Number": 94,
+      "global_id": 58702062
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Арбат",
+        "ID": 11,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "3c10d70e-ebf0-454c-b2b4-9be15903d3c8",
+        "Station": "Библиотека имени Ленина",
+        "global_id": 58702063
+      },
+      "Number": 95,
+      "global_id": 58702063
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Некрасовка",
+        "ID": 229,
+        "Line": "Некрасовская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "e691e9c2-5c1e-4d82-936c-bf8c94b9d53d",
+        "Station": "Некрасовка",
+        "global_id": 58702064
+      },
+      "Number": 96,
+      "global_id": 58702064
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Южнопортовый район",
+        "ID": 124,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "ce03d690-cf38-4604-8b37-688b071a6132",
+        "Station": "Волгоградский проспект",
+        "global_id": 58702065
+      },
+      "Number": 97,
+      "global_id": 58702065
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Мещанский район",
+        "ID": 164,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "9416907f-a119-4802-ae0c-87d13f83518a",
+        "Station": "Трубная",
+        "global_id": 58702066
+      },
+      "Number": 98,
+      "global_id": 58702066
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Аэропорт",
+        "ID": 34,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "8fabc7f4-e2fb-4a04-8ba4-b9d1311d8c61",
+        "Station": "Динамо",
+        "global_id": 58702067
+      },
+      "Number": 99,
+      "global_id": 58702067
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Алексеевский район",
+        "ID": 91,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "af848622-ad7e-4677-8311-9a4a4206455c",
+        "Station": "Алексеевская",
+        "global_id": 58702068
+      },
+      "Number": 100,
+      "global_id": 58702068
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Северное Тушино",
+        "ID": 110,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "72b44055-81e4-4148-a561-347907921432",
+        "Station": "Планерная",
+        "global_id": 58702071
+      },
+      "Number": 101,
+      "global_id": 58702071
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хамовники",
+        "ID": 15,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "78ca4eb5-f5e5-4638-bf28-a10554961cf0",
+        "Station": "Спортивная",
+        "global_id": 58702072
+      },
+      "Number": 102,
+      "global_id": 58702072
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Мещанский район",
+        "ID": 201,
+        "Line": "Кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "строится",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "8d293253-cf59-4153-ad97-2204480d3f4f",
+        "Station": "Суворовская",
+        "global_id": 58702074
+      },
+      "Number": 103,
+      "global_id": 58702074
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Таганский район",
+        "ID": 122,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "d52831ce-5b28-400e-9f12-c6076e7e9db3",
+        "Station": "Таганская",
+        "global_id": 58702075
+      },
+      "Number": 104,
+      "global_id": 58702075
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Дорогомилово",
+        "ID": 51,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155459,
+          "value": "Киевский вокзал"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058616246,
+          "value": "Киевский"
+        },
+        "RouteIcon": "7f439048-5fef-4423-98ea-796bdb89625c",
+        "Station": "Киевская",
+        "global_id": 58702076
+      },
+      "Number": 105,
+      "global_id": 58702076
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 30,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "b4d94a4b-564b-41cc-ba9a-b117c476b634",
+        "Station": "Театральная",
+        "global_id": 58702077
+      },
+      "Number": 106,
+      "global_id": 58702077
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Сокольники",
+        "ID": 4,
+        "Line": "Сокольническая линия",
+        "MCDStation": {
+          "global_id": 2608947198,
+          "value": "Митьково"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "883a4aa6-4588-464b-aec9-6a8adf92aeb8",
+        "Station": "Сокольники",
+        "global_id": 58702078
+      },
+      "Number": 107,
+      "global_id": 58702078
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508985132,
+          "value": "Тестовская"
+        },
+        "District": "Пресненский район",
+        "ID": 217,
+        "Line": "Солнцевская линия",
+        "MCDStation": {
+          "global_id": 1058903381,
+          "value": "Тестовская (Москва-Сити)"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155494,
+          "value": "Тестовская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "7afed5e9-9594-48db-bc62-f7b7e74a38e1",
+        "Station": "Деловой центр",
+        "global_id": 58702079
+      },
+      "Number": 108,
+      "global_id": 58702079
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Северное Бутово",
+        "ID": 161,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "a5c181e2-08d3-4b9d-823a-3889c3d5f6ff",
+        "Station": "Бульвар Дмитрия Донского",
+        "global_id": 58702080
+      },
+      "Number": 109,
+      "global_id": 58702080
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Зябликово",
+        "ID": 177,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "a6e9b3f7-b534-4e44-87ed-c3f4fc938b02",
+        "Station": "Шипиловская",
+        "global_id": 58702081
+      },
+      "Number": 110,
+      "global_id": 58702081
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508985008,
+          "value": "Белорусский вокзал"
+        },
+        "District": "Тверской район",
+        "ID": 83,
+        "Line": "Кольцевая линия",
+        "MCDStation": {
+          "global_id": 1058906594,
+          "value": "Белорусская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155385,
+          "value": "Белорусская"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058611508,
+          "value": "Белорусский"
+        },
+        "RouteIcon": "313ee9db-1503-4a68-9957-a6d9a2dafc8b",
+        "Station": "Белорусская",
+        "global_id": 58702083
+      },
+      "Number": 111,
+      "global_id": 58702083
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Якиманка",
+        "ID": 149,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "c067791a-ffdd-4d64-9ca3-a94a1654a27d",
+        "Station": "Полянка",
+        "global_id": 58702084
+      },
+      "Number": 112,
+      "global_id": 58702084
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Крылатское",
+        "ID": 56,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "2e9625e3-2b59-4ccd-873a-b9e950746a88",
+        "Station": "Крылатское",
+        "global_id": 58702085
+      },
+      "Number": 113,
+      "global_id": 58702085
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Южное Тушино",
+        "ID": 111,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "83e1b4ab-04db-4cac-a906-07d5eefcf859",
+        "Station": "Сходненская",
+        "global_id": 58702086
+      },
+      "Number": 114,
+      "global_id": 58702086
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 48,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "3f0f07ea-8166-49bb-81e5-304a25d7515d",
+        "Station": "Площадь Революции",
+        "global_id": 58702087
+      },
+      "Number": 115,
+      "global_id": 58702087
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Тропарёво-Никулино",
+        "ID": 19,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "34cd6dc2-1f01-4b71-9089-f71cf17000be",
+        "Station": "Юго-Западная",
+        "global_id": 58702088
+      },
+      "Number": 116,
+      "global_id": 58702088
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Перово",
+        "ID": 132,
+        "Line": "Калининская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "65c36564-dcbf-43c9-9b13-c84928e2faca",
+        "Station": "Шоссе Энтузиастов",
+        "global_id": 58702089
+      },
+      "Number": 117,
+      "global_id": 58702089
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 96,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "3f782f33-eef7-49e3-a306-391f9cee8a11",
+        "Station": "Китай-город",
+        "global_id": 58702090
+      },
+      "Number": 118,
+      "global_id": 58702090
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Щукино",
+        "ID": 113,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": {
+          "global_id": 1058984955,
+          "value": "Щукинская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155510,
+          "value": "Щукинская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "e57f25d0-b915-4b53-a08b-ccd2c43da9b0",
+        "Station": "Щукинская",
+        "global_id": 58702091
+      },
+      "Number": 119,
+      "global_id": 58702091
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Северное Бутово",
+        "ID": 216,
+        "Line": "Бутовская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "de59b23e-4aa7-4581-99ca-cbbba65e4077",
+        "Station": "Лесопарковая",
+        "global_id": 58702092
+      },
+      "Number": 120,
+      "global_id": 58702092
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Новогиреево",
+        "ID": 130,
+        "Line": "Калининская линия",
+        "MCDStation": {
+          "global_id": 2616716786,
+          "value": "Новогиреево"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155457,
+          "value": "Новогиреево"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "1d806f0f-3434-449d-b862-60f33d75ddbb",
+        "Station": "Новогиреево",
+        "global_id": 58702093
+      },
+      "Number": 121,
+      "global_id": 58702093
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Басманный район",
+        "ID": 47,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": {
+          "global_id": 1059233904,
+          "value": "Курская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155409,
+          "value": "Курская"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058614652,
+          "value": "Курский"
+        },
+        "RouteIcon": "e9b6754d-6760-49b1-9bca-6d1b699ecbda",
+        "Station": "Курская",
+        "global_id": 58702094
+      },
+      "Number": 122,
+      "global_id": 58702094
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Дорогомилово",
+        "ID": 223,
+        "Line": "Солнцевская линия",
+        "MCDStation": {
+          "global_id": 2616701750,
+          "value": "Минская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 2363186137,
+          "value": "Минская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "c6be086d-98e1-4265-b16a-aff6094f8a02",
+        "Station": "Минская",
+        "global_id": 58702098
+      },
+      "Number": 123,
+      "global_id": 58702098
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Дорогомилово",
+        "ID": 67,
+        "Line": "Филёвская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "9e0e6bc2-0876-4735-b8ce-6f575e1d26e9",
+        "Station": "Студенческая",
+        "global_id": 58702099
+      },
+      "Number": 124,
+      "global_id": 58702099
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Чертаново Центральное",
+        "ID": 158,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "32560f21-f552-47e4-8dcf-ce697a2a18d6",
+        "Station": "Пражская",
+        "global_id": 58702100
+      },
+      "Number": 125,
+      "global_id": 58702100
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хамовники",
+        "ID": 74,
+        "Line": "Кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "abf1fad9-acf4-43ab-8b31-d4298dfb1028",
+        "Station": "Парк культуры",
+        "global_id": 58702101
+      },
+      "Number": 126,
+      "global_id": 58702101
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Аэропорт",
+        "ID": 35,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "96e03d31-b683-4d11-a40c-a8d7879a2ea6",
+        "Station": "Аэропорт",
+        "global_id": 58702102
+      },
+      "Number": 127,
+      "global_id": 58702102
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Мещанский район",
+        "ID": 81,
+        "Line": "Кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "cd0abf7d-36a4-45be-8740-e6faa4d56a61",
+        "Station": "Проспект Мира",
+        "global_id": 58702103
+      },
+      "Number": 128,
+      "global_id": 58702103
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Замоскворечье",
+        "ID": 97,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "dfcd5016-566c-4e4f-abbd-6f1cc7ddb26e",
+        "Station": "Третьяковская",
+        "global_id": 58702104
+      },
+      "Number": 129,
+      "global_id": 58702104
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Марьина Роща",
+        "ID": 162,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": {
+          "global_id": 2577702298,
+          "value": "Марьина Роща"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 2577703365,
+          "value": "Марьина Роща"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "065db2e7-3f14-4777-bb41-c3552d830d1a",
+        "Station": "Марьина Роща",
+        "global_id": 58702105
+      },
+      "Number": 130,
+      "global_id": 58702105
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 121,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "5b6ede5e-d5d1-4900-9524-12b41488caac",
+        "Station": "Китай-город",
+        "global_id": 58702106
+      },
+      "Number": 131,
+      "global_id": 58702106
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Лефортово",
+        "ID": 133,
+        "Line": "Калининская линия",
+        "MCDStation": {
+          "global_id": 2608948139,
+          "value": "Авиамоторная"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155548,
+          "value": "Авиамоторная"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "82adb7d0-fc5e-4395-a404-11b29771ec30",
+        "Station": "Авиамоторная",
+        "global_id": 58702107
+      },
+      "Number": 132,
+      "global_id": 58702107
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Зюзино",
+        "ID": 154,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "41883184-ce31-4a1d-9f62-bd9a9658d9f4",
+        "Station": "Нахимовский проспект",
+        "global_id": 58702108
+      },
+      "Number": 133,
+      "global_id": 58702108
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Братеево",
+        "ID": 196,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "4b1c5314-31c6-484d-90d3-b78cd27d49da",
+        "Station": "Алма-Атинская",
+        "global_id": 58702109
+      },
+      "Number": 134,
+      "global_id": 58702109
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 146,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "56df07ba-06d6-4015-9f78-7f9c3e050d21",
+        "Station": "Цветной бульвар",
+        "global_id": 58702110
+      },
+      "Number": 135,
+      "global_id": 58702110
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508983290,
+          "value": "Окружная"
+        },
+        "District": "Тимирязевский район",
+        "ID": 210,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": {
+          "global_id": 1058907212,
+          "value": "Окружная"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132046990,
+          "value": "Окружная"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "f250f89c-682f-4cba-b7d7-d6f9c730eace",
+        "Station": "Окружная",
+        "global_id": 58702111
+      },
+      "Number": 136,
+      "global_id": 58702111
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Замоскворечье",
+        "ID": 76,
+        "Line": "Кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "738f49f5-db62-4334-a4ad-97390110f4d5",
+        "Station": "Добрынинская",
+        "global_id": 58702112
+      },
+      "Number": 137,
+      "global_id": 58702112
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Нагатино-Садовники",
+        "ID": 197,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "95da653f-7277-4b8e-abaa-67709f6555f7",
+        "Station": "Технопарк",
+        "global_id": 58702113
+      },
+      "Number": 138,
+      "global_id": 58702113
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Замоскворечье",
+        "ID": 150,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "e83491ae-b6ea-45d5-aa01-ce22d3180e9b",
+        "Station": "Серпуховская",
+        "global_id": 58702114
+      },
+      "Number": 139,
+      "global_id": 58702114
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Нагатино-Садовники",
+        "ID": 25,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "c72ad2b4-f997-455b-a8b5-d68af5df6496",
+        "Station": "Каширская",
+        "global_id": 58702115
+      },
+      "Number": 140,
+      "global_id": 58702115
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Выхино-Жулебино",
+        "ID": 205,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "0df0481a-dece-4ef5-8dbe-cc113fe36054",
+        "Station": "Жулебино",
+        "global_id": 58702116
+      },
+      "Number": 141,
+      "global_id": 58702116
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "Бескудниковский район",
+        "ID": 212,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "b8548605-f6eb-4e99-9600-b046c90292c9",
+        "Station": "Селигерская",
+        "global_id": 58702117
+      },
+      "Number": 142,
+      "global_id": 58702117
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Выхино-Жулебино",
+        "ID": 234,
+        "Line": "Некрасовская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "1d477e88-05e3-4ba4-9ac2-d5de211ea3ae",
+        "Station": "Юго-Восточная",
+        "global_id": 58702118
+      },
+      "Number": 143,
+      "global_id": 58702118
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Солнцево",
+        "ID": 266,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "a7b38ac0-d83e-4e2d-9e37-e85040a137e3",
+        "Station": "Солнцево",
+        "global_id": 58702119
+      },
+      "Number": 144,
+      "global_id": 58702119
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Митино",
+        "ID": 200,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "c1a4e123-92fa-4233-b239-1ab6351c2d63",
+        "Station": "Пятницкое шоссе",
+        "global_id": 58702120
+      },
+      "Number": 145,
+      "global_id": 58702120
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Южное Бутово",
+        "ID": 183,
+        "Line": "Бутовская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "5e4383ee-5888-4704-bbb8-77f6fbef8138",
+        "Station": "Улица Скобелевская",
+        "global_id": 58702121
+      },
+      "Number": 146,
+      "global_id": 58702121
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Раменки",
+        "ID": 16,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "9abd7150-273a-4465-a61a-4380dc8022e3",
+        "Station": "Воробьёвы горы",
+        "global_id": 58702122
+      },
+      "Number": 147,
+      "global_id": 58702122
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Раменки",
+        "ID": 246,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "d43fa9a3-a30e-4bef-8b1e-0d39acefd79c",
+        "Station": "Мичуринский проспект",
+        "global_id": 58702123
+      },
+      "Number": 148,
+      "global_id": 58702123
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "Бескудниковский район",
+        "ID": 211,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "af29317b-7735-481f-ab2c-5268b96f3554",
+        "Station": "Верхние Лихоборы",
+        "global_id": 58702124
+      },
+      "Number": 149,
+      "global_id": 58702124
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Строгино",
+        "ID": 57,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "f3e8f800-b859-417a-bd3c-af664933dddd",
+        "Station": "Строгино",
+        "global_id": 58702125
+      },
+      "Number": 150,
+      "global_id": 58702125
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Отрадное",
+        "ID": 139,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "79440dfb-90c8-4b73-abe9-b7bad37a20a7",
+        "Station": "Отрадное",
+        "global_id": 58702126
+      },
+      "Number": 151,
+      "global_id": 58702126
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Кузьминки",
+        "ID": 126,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "0d183dbc-c367-464d-953a-df41ada11b19",
+        "Station": "Кузьминки",
+        "global_id": 58702127
+      },
+      "Number": 152,
+      "global_id": 58702127
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508986102,
+          "value": "Кунцевская"
+        },
+        "District": "район Кунцево",
+        "ID": 61,
+        "Line": "Филёвская линия",
+        "MCDStation": {
+          "global_id": 1058901824,
+          "value": "Кунцевская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155392,
+          "value": "Кунцевская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "63210ef3-688b-45cb-bc65-13d8551b8e85",
+        "Station": "Кунцевская",
+        "global_id": 58702128
+      },
+      "Number": 153,
+      "global_id": 58702128
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Рязанский район",
+        "ID": 233,
+        "Line": "Некрасовская линия",
+        "MCDStation": {
+          "global_id": 2608949019,
+          "value": "Вешняки"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155448,
+          "value": "Вешняки"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "8f9fbec3-d162-4889-bc10-8cfc3671bf59",
+        "Station": "Окская",
+        "global_id": 58702129
+      },
+      "Number": 154,
+      "global_id": 58702129
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Митино",
+        "ID": 60,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "05d18aa9-b71d-451c-b8fd-5d659b204889",
+        "Station": "Митино",
+        "global_id": 58702130
+      },
+      "Number": 155,
+      "global_id": 58702130
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "Академический район",
+        "ID": 101,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "fba934d4-401c-488a-958f-095711308a83",
+        "Station": "Академическая",
+        "global_id": 58702131
+      },
+      "Number": 156,
+      "global_id": 58702131
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Таганский район",
+        "ID": 123,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "3579c2e5-7b79-4440-b8fe-ff9fd7852115",
+        "Station": "Пролетарская",
+        "global_id": 58702132
+      },
+      "Number": 157,
+      "global_id": 58702132
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508985132,
+          "value": "Тестовская"
+        },
+        "District": "Пресненский район",
+        "ID": 240,
+        "Line": "Рублёво-Архангельская линия",
+        "MCDStation": {
+          "global_id": 1058903381,
+          "value": "Тестовская (Москва-Сити)"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155494,
+          "value": "Тестовская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "f901e0dc-af0a-46a7-bd92-9074118b7cb1",
+        "Station": "Деловой центр",
+        "global_id": 58702134
+      },
+      "Number": 158,
+      "global_id": 58702134
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Красносельский район",
+        "ID": 95,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "1d71e65b-27b3-40fc-9ec3-a38be739c5e6",
+        "Station": "Тургеневская",
+        "global_id": 58702135
+      },
+      "Number": 159,
+      "global_id": 58702135
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Коньково",
+        "ID": 105,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "f54109b7-3087-496a-a965-b662de88d863",
+        "Station": "Беляево",
+        "global_id": 58702136
+      },
+      "Number": 160,
+      "global_id": 58702136
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Царицыно",
+        "ID": 23,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": {
+          "global_id": 1059237948,
+          "value": "Царицыно"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155420,
+          "value": "Царицыно"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "64a253b3-a866-4603-a085-b48ea3f8253d",
+        "Station": "Царицыно",
+        "global_id": 58702137
+      },
+      "Number": 161,
+      "global_id": 58702137
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хамовники",
+        "ID": 219,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "строится",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "093ee7e8-b92c-4ffb-8b80-5608dd59a93a",
+        "Station": "Волхонка",
+        "global_id": 58702138
+      },
+      "Number": 162,
+      "global_id": 58702138
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Дорогомилово",
+        "ID": 68,
+        "Line": "Филёвская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155459,
+          "value": "Киевский вокзал"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058616246,
+          "value": "Киевский"
+        },
+        "RouteIcon": "f93d3288-1e92-4244-a9ba-0fbbde44a6a0",
+        "Station": "Киевская",
+        "global_id": 58702139
+      },
+      "Number": 163,
+      "global_id": 58702139
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "Хорошёвский район",
+        "ID": 115,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "a3369406-23cb-4f14-9bc7-287d0fa6c87d",
+        "Station": "Полежаевская",
+        "global_id": 58702140
+      },
+      "Number": 164,
+      "global_id": 58702140
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Текстильщики",
+        "ID": 255,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": {
+          "global_id": 1059235328,
+          "value": "Текстильщики"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155413,
+          "value": "Текстильщики"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "311fa51f-332a-4840-929b-f71328ac319c",
+        "Station": "Текстильщики",
+        "global_id": 58702141
+      },
+      "Number": 165,
+      "global_id": 58702141
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "Войковский район",
+        "ID": 37,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": {
+          "global_id": 1058985425,
+          "value": "Стрешнево"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155400,
+          "value": "Стрешнево"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "ead9ebc9-d91b-4a32-9a6a-ae5818f75614",
+        "Station": "Войковская",
+        "global_id": 58702142
+      },
+      "Number": 166,
+      "global_id": 58702142
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Солнцево",
+        "ID": 195,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "6fa31d99-777c-48ae-96b4-90d292322aa9",
+        "Station": "Саларьево",
+        "global_id": 58702143
+      },
+      "Number": 167,
+      "global_id": 58702143
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Марьино",
+        "ID": 174,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "adb224ef-c532-4c85-a7f2-0f0c302f906a",
+        "Station": "Братиславская",
+        "global_id": 58702144
+      },
+      "Number": 168,
+      "global_id": 58702144
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Чертаново Центральное",
+        "ID": 157,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "125ad791-ab6e-47f8-9cef-31080ed8aaed",
+        "Station": "Южная",
+        "global_id": 58702145
+      },
+      "Number": 169,
+      "global_id": 58702145
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Дорогомилово",
+        "ID": 85,
+        "Line": "Кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155459,
+          "value": "Киевский вокзал"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058616246,
+          "value": "Киевский"
+        },
+        "RouteIcon": "f817c5bc-2d9b-4084-b0b5-b93a0260b1cc",
+        "Station": "Киевская",
+        "global_id": 58702146
+      },
+      "Number": 170,
+      "global_id": 58702146
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508985977,
+          "value": "Славянский бульвар"
+        },
+        "District": "район Фили-Давыдково",
+        "ID": 53,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": {
+          "global_id": 1058902031,
+          "value": "Славянский бульвар"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155390,
+          "value": "Славянский бульвар"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "7851d71d-1fc7-4472-b0d7-09a0361e5bf6",
+        "Station": "Славянский бульвар",
+        "global_id": 58702147
+      },
+      "Number": 171,
+      "global_id": 58702147
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Свиблово",
+        "ID": 88,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "ba86ccdc-4aba-49c5-9ac2-7625be74303c",
+        "Station": "Свиблово",
+        "global_id": 58702148
+      },
+      "Number": 172,
+      "global_id": 58702148
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Раменки",
+        "ID": 17,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "bedddbf0-0f90-43ac-aaff-24c87a27468e",
+        "Station": "Университет",
+        "global_id": 58702149
+      },
+      "Number": 173,
+      "global_id": 58702149
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Северное Бутово",
+        "ID": 182,
+        "Line": "Бутовская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "2b28532c-6bc8-44c1-a537-e5e8ef757a37",
+        "Station": "Улица Старокачаловская",
+        "global_id": 58702150
+      },
+      "Number": 174,
+      "global_id": 58702150
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Соколиная Гора",
+        "ID": 45,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": {
+          "global_id": 2608947208,
+          "value": "Электрозаводская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155441,
+          "value": "Электрозаводская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "65914a25-737d-4ea5-bf0d-a67350d14d20",
+        "Station": "Электрозаводская",
+        "global_id": 58702151
+      },
+      "Number": 175,
+      "global_id": 58702151
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Ясенево",
+        "ID": 108,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "27b6712d-6562-42e4-8e96-7c02149d470a",
+        "Station": "Ясенево",
+        "global_id": 58702152
+      },
+      "Number": 176,
+      "global_id": 58702152
+    },
+    {
+      "Cells": {
+        "AdmArea": "Новомосковский административный округ",
+        "AeroexpressStation": null,
+        "District": "район Коммунарка",
+        "ID": 194,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "73853ad1-624c-4ba9-9911-8b2c344b4424",
+        "Station": "Румянцево",
+        "global_id": 58702153
+      },
+      "Number": 177,
+      "global_id": 58702153
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Тропарёво-Никулино",
+        "ID": 193,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "d9397f45-0a4f-49f7-b5c0-f98e94efad9c",
+        "Station": "Тропарёво",
+        "global_id": 58702154
+      },
+      "Number": 178,
+      "global_id": 58702154
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Таганский район",
+        "ID": 78,
+        "Line": "Кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "b4065862-1c3d-477f-b260-02c2d7dfcc29",
+        "Station": "Таганская",
+        "global_id": 58702155
+      },
+      "Number": 179,
+      "global_id": 58702155
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Орехово-Борисово Северное",
+        "ID": 22,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "be1b3f6e-6a14-4250-b267-73dcba037abb",
+        "Station": "Орехово",
+        "global_id": 58702157
+      },
+      "Number": 180,
+      "global_id": 58702157
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Новогиреево",
+        "ID": 131,
+        "Line": "Калининская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "ba9c4813-f936-4161-be91-9f413170cad9",
+        "Station": "Перово",
+        "global_id": 58702158
+      },
+      "Number": 181,
+      "global_id": 58702158
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Южнопортовый район",
+        "ID": 169,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "28c4d0eb-d83d-4608-94c8-a0353fccbb2e",
+        "Station": "Дубровка",
+        "global_id": 58702160
+      },
+      "Number": 182,
+      "global_id": 58702160
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Москворечье-Сабурово",
+        "ID": 252,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "828a9c1e-56d0-4221-a866-1d908f6954dd",
+        "Station": "Каширская",
+        "global_id": 58702161
+      },
+      "Number": 183,
+      "global_id": 58702161
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Соколиная Гора",
+        "ID": 44,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "02e4847c-7964-426b-a92e-bfbb9a08afc7",
+        "Station": "Семёновская",
+        "global_id": 58702162
+      },
+      "Number": 184,
+      "global_id": 58702162
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Рязанский район",
+        "ID": 232,
+        "Line": "Некрасовская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "522e4980-b1a8-4d60-b09f-dd259b5ec0ac",
+        "Station": "Стахановская",
+        "global_id": 58702163
+      },
+      "Number": 185,
+      "global_id": 58702163
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508986102,
+          "value": "Кунцевская"
+        },
+        "District": "район Кунцево",
+        "ID": 54,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": {
+          "global_id": 1058901824,
+          "value": "Кунцевская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155392,
+          "value": "Кунцевская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "0f316efe-e22d-4d3e-a241-59734c44e654",
+        "Station": "Кунцевская",
+        "global_id": 58702164
+      },
+      "Number": 186,
+      "global_id": 58702164
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тимирязевский район",
+        "ID": 209,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": {
+          "global_id": 2608946922,
+          "value": "Петровско-Разумовская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155430,
+          "value": "Петровско-Разумовская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "eec3fcf1-51ca-45cd-9972-7dd112b5f701",
+        "Station": "Петровско-Разумовская",
+        "global_id": 58702165
+      },
+      "Number": 187,
+      "global_id": 58702165
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Ясенево",
+        "ID": 107,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "27d17e2b-444b-4aa4-9b6f-1366b2b59fff",
+        "Station": "Тёплый стан",
+        "global_id": 58702166
+      },
+      "Number": 188,
+      "global_id": 58702166
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Выхино-Жулебино",
+        "ID": 128,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": {
+          "global_id": 2608949023,
+          "value": "Выхино"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155449,
+          "value": "Выхино"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "f067ef28-f11a-476e-a178-a6372c69b472",
+        "Station": "Выхино",
+        "global_id": 58702168
+      },
+      "Number": 189,
+      "global_id": 58702168
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Царицыно",
+        "ID": 24,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "c6f2998f-e672-4beb-bc32-0dc2a7641713",
+        "Station": "Кантемировская",
+        "global_id": 58702170
+      },
+      "Number": 190,
+      "global_id": 58702170
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Кунцево",
+        "ID": 55,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "f089f05f-b15f-4e17-b4d9-1f72e28fd830",
+        "Station": "Молодёжная",
+        "global_id": 58702172
+      },
+      "Number": 191,
+      "global_id": 58702172
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Отрадное",
+        "ID": 140,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "eeb219e6-fe8c-45d6-a39c-dcde37eebdbd",
+        "Station": "Владыкино",
+        "global_id": 58702173
+      },
+      "Number": 192,
+      "global_id": 58702173
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Таганский район",
+        "ID": 168,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "b74f70cb-183e-4fe8-87dc-7427ae246360",
+        "Station": "Крестьянская застава",
+        "global_id": 58702174
+      },
+      "Number": 193,
+      "global_id": 58702174
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "Хорошёвский район",
+        "ID": 238,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "d0a14a06-b5eb-41df-9969-77790fb81367",
+        "Station": "Хорошёвская",
+        "global_id": 58702175
+      },
+      "Number": 194,
+      "global_id": 58702175
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Зябликово",
+        "ID": 178,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "fa3bb6d5-8bf1-4894-a44e-c3a8b73c4ead",
+        "Station": "Зябликово",
+        "global_id": 58702176
+      },
+      "Number": 195,
+      "global_id": 58702176
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тимирязевский район",
+        "ID": 141,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": {
+          "global_id": 2608946922,
+          "value": "Петровско-Разумовская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155430,
+          "value": "Петровско-Разумовская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "741281dd-201f-43d2-a785-98136cefa0dc",
+        "Station": "Петровско-Разумовская",
+        "global_id": 58702177
+      },
+      "Number": 196,
+      "global_id": 58702177
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Красносельский район",
+        "ID": 5,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "0667e349-f38e-4cd8-ac64-323e8f697f63",
+        "Station": "Красносельская",
+        "global_id": 58702178
+      },
+      "Number": 197,
+      "global_id": 58702178
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Басманный район",
+        "ID": 8,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "63cfa1c6-9808-4e3f-8128-577baabff94d",
+        "Station": "Чистые пруды",
+        "global_id": 58702180
+      },
+      "Number": 198,
+      "global_id": 58702180
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Восточное Дегунино",
+        "ID": 214,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": {
+          "global_id": 1058907703,
+          "value": "Лианозово"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155380,
+          "value": "Лианозово"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "2fe32f89-1d2f-4669-a6d7-b952e84e4831",
+        "Station": "Лианозово",
+        "global_id": 58702181
+      },
+      "Number": 199,
+      "global_id": 58702181
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Красносельский район",
+        "ID": 80,
+        "Line": "Кольцевая линия",
+        "MCDStation": {
+          "global_id": 2616711959,
+          "value": "Площадь трёх вокзалов"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155426,
+          "value": "Ленинградский вокзал"
+        },
+        "RailwayTerminal": [
+          {
+            "global_id": 1058613060,
+            "value": "Ленинградский"
+          },
+          {
+            "global_id": 1058611738,
+            "value": "Казанский"
+          },
+          {
+            "global_id": 1058612845,
+            "value": "Ярославский"
+          }
+        ],
+        "RouteIcon": "4cedc899-cc0b-46c2-8d3f-61096e212b80",
+        "Station": "Комсомольская",
+        "global_id": 58702182
+      },
+      "Number": 200,
+      "global_id": 58702182
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Красносельский район",
+        "ID": 165,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "936b719e-5c9e-4c23-a18b-ed9ecf764472",
+        "Station": "Сретенский бульвар",
+        "global_id": 58702183
+      },
+      "Number": 201,
+      "global_id": 58702183
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Раменки",
+        "ID": 247,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "70a96502-7658-48cc-987d-cefec765f896",
+        "Station": "Проспект Вернадского",
+        "global_id": 58702184
+      },
+      "Number": 202,
+      "global_id": 58702184
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Арбат",
+        "ID": 148,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "6bc1b880-f162-4662-a1ed-4a151e13c2d4",
+        "Station": "Боровицкая",
+        "global_id": 58702185
+      },
+      "Number": 203,
+      "global_id": 58702185
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Бибирево",
+        "ID": 138,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "173560e0-001e-44e5-a732-65ff9aaf48eb",
+        "Station": "Бибирево",
+        "global_id": 58702186
+      },
+      "Number": 204,
+      "global_id": 58702186
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Левобережный",
+        "ID": 39,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "87988739-f433-4b22-b05a-55c4d24466fd",
+        "Station": "Речной вокзал",
+        "global_id": 58702187
+      },
+      "Number": 205,
+      "global_id": 58702187
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Люблино",
+        "ID": 173,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "15523868-678b-41ae-8115-7d4a17e82e45",
+        "Station": "Люблино",
+        "global_id": 58702188
+      },
+      "Number": 206,
+      "global_id": 58702188
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Бутырский район",
+        "ID": 207,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": {
+          "global_id": 2608947179,
+          "value": "Останкино"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155429,
+          "value": "Останкино"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "1518fde7-e26c-4e7f-9fc8-519c4e2b2155",
+        "Station": "Бутырская",
+        "global_id": 58702189
+      },
+      "Number": 207,
+      "global_id": 58702189
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Щукино",
+        "ID": 114,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "d6fbd568-2f77-40a3-aa49-f770eb1e4df9",
+        "Station": "Октябрьское поле",
+        "global_id": 58702190
+      },
+      "Number": 208,
+      "global_id": 58702190
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Замоскворечье",
+        "ID": 29,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "0c039e34-e09f-4582-a119-e6aef2f5621a",
+        "Station": "Новокузнецкая",
+        "global_id": 58702191
+      },
+      "Number": 209,
+      "global_id": 58702191
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Дорогомилово",
+        "ID": 66,
+        "Line": "Филёвская линия",
+        "MCDStation": {
+          "global_id": 2616703635,
+          "value": "Кутузовская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 2616728372,
+          "value": "Кутузовская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "96b30d75-7064-46ea-8c9e-6a32ec667171",
+        "Station": "Кутузовская",
+        "global_id": 58702192
+      },
+      "Number": 210,
+      "global_id": 58702192
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Покровское-Стрешнево",
+        "ID": 112,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": {
+          "global_id": 1058984243,
+          "value": "Тушинская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155511,
+          "value": "Тушинская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "7a05f5a8-d395-4049-950d-d86cbb0c6f21",
+        "Station": "Тушинская",
+        "global_id": 58702194
+      },
+      "Number": 211,
+      "global_id": 58702194
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Нагатино-Садовники",
+        "ID": 26,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "66516034-a183-475e-abf1-ae9899a3c761",
+        "Station": "Коломенская",
+        "global_id": 58702195
+      },
+      "Number": 212,
+      "global_id": 58702195
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Якиманка",
+        "ID": 75,
+        "Line": "Кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "569affa2-6d03-4015-a54e-b1235a5f1b64",
+        "Station": "Октябрьская",
+        "global_id": 58702196
+      },
+      "Number": 213,
+      "global_id": 58702196
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Проспект Вернадского",
+        "ID": 18,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "613fe6b3-bf0a-4f12-80e9-e65901d3b83c",
+        "Station": "Проспект Вернадского",
+        "global_id": 58702197
+      },
+      "Number": 214,
+      "global_id": 58702197
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "Нагорный район",
+        "ID": 153,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "a630f59d-31b3-4e00-b116-d552231883ab",
+        "Station": "Нагорная",
+        "global_id": 58702198
+      },
+      "Number": 215,
+      "global_id": 58702198
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Пресненский район",
+        "ID": 72,
+        "Line": "Филёвская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "d0b477c0-e57a-48d6-9105-4e18a6cdb40e",
+        "Station": "Деловой центр",
+        "global_id": 58702199
+      },
+      "Number": 216,
+      "global_id": 58702199
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Южное Бутово",
+        "ID": 186,
+        "Line": "Бутовская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "eb36c8ce-2b4f-4ba5-802b-194c5ae1cf33",
+        "Station": "Бунинская аллея",
+        "global_id": 58702200
+      },
+      "Number": 217,
+      "global_id": 58702200
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Мещанский район",
+        "ID": 92,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": {
+          "global_id": 1058999474,
+          "value": "Рижская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155428,
+          "value": "Рижская"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058611993,
+          "value": "Рижский"
+        },
+        "RouteIcon": "e85ca915-fa7f-4fd3-8dad-c773da950ad1",
+        "Station": "Рижская",
+        "global_id": 58702201
+      },
+      "Number": 218,
+      "global_id": 58702201
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Ясенево",
+        "ID": 109,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "bac6ed18-428c-43e9-a933-288663ec0f2f",
+        "Station": "Новоясеневская",
+        "global_id": 58702203
+      },
+      "Number": 219,
+      "global_id": 58702203
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Басманный район",
+        "ID": 46,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "62096cc8-9381-420f-ad78-ec86b902fc12",
+        "Station": "Бауманская",
+        "global_id": 58702204
+      },
+      "Number": 220,
+      "global_id": 58702204
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Богородское",
+        "ID": 1,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "7e6b26ba-3add-4547-a580-7d378d5ced6b",
+        "Station": "Бульвар Рокоссовского",
+        "global_id": 58702205
+      },
+      "Number": 221,
+      "global_id": 58702205
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Преображенское",
+        "ID": 2,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": {
+          "global_id": 1124877069,
+          "value": "Восточный"
+        },
+        "RouteIcon": "b8bb4307-f1e9-4a66-a5b4-6fbad57cd468",
+        "Station": "Черкизовская",
+        "global_id": 58702206
+      },
+      "Number": 222,
+      "global_id": 58702206
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Тёплый Стан",
+        "ID": 106,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "a3c2393a-3a31-4f2a-a06f-9281f110156f",
+        "Station": "Коньково",
+        "global_id": 58702207
+      },
+      "Number": 223,
+      "global_id": 58702207
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 145,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "3e98ba36-5f2a-43ba-ad55-81500daebf2f",
+        "Station": "Менделеевская",
+        "global_id": 58702208
+      },
+      "Number": 224,
+      "global_id": 58702208
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Косино-Ухтомский",
+        "ID": 227,
+        "Line": "Некрасовская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "79fda6ba-5322-496a-9a09-baae4a6feb29",
+        "Station": "Улица Дмитриевского",
+        "global_id": 58702209
+      },
+      "Number": 225,
+      "global_id": 58702209
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Соколиная Гора",
+        "ID": 259,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": {
+          "global_id": 2608947208,
+          "value": "Электрозаводская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155441,
+          "value": "Электрозаводская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "1f1b2983-03ff-4bf9-8d41-e3f606b66558",
+        "Station": "Электрозаводская",
+        "global_id": 58702210
+      },
+      "Number": 226,
+      "global_id": 58702210
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Раменки",
+        "ID": 225,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "95aa6650-5e01-4f57-8f95-18b9a644ed04",
+        "Station": "Раменки",
+        "global_id": 58702211
+      },
+      "Number": 227,
+      "global_id": 58702211
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Арбат",
+        "ID": 50,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "896fcda3-0957-40d3-b48d-4eabef17a8c2",
+        "Station": "Смоленская",
+        "global_id": 58702212
+      },
+      "Number": 228,
+      "global_id": 58702212
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Пресненский район",
+        "ID": 118,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "cdfe019d-d467-4df9-9694-7ea506818471",
+        "Station": "Баррикадная",
+        "global_id": 58702213
+      },
+      "Number": 229,
+      "global_id": 58702213
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Филёвский Парк",
+        "ID": 64,
+        "Line": "Филёвская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "04fe5ab3-6977-4677-b467-55c48e6f0873",
+        "Station": "Багратионовская",
+        "global_id": 58702214
+      },
+      "Number": 230,
+      "global_id": 58702214
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Бабушкинский район",
+        "ID": 87,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "3eec9f43-0e93-45d4-8eca-3e93902e668d",
+        "Station": "Бабушкинская",
+        "global_id": 58702215
+      },
+      "Number": 231,
+      "global_id": 58702215
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хамовники",
+        "ID": 12,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "8b5e0038-5c2c-4861-8247-d521b72db0a1",
+        "Station": "Кропоткинская",
+        "global_id": 58702216
+      },
+      "Number": 232,
+      "global_id": 58702216
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Мещанский район",
+        "ID": 93,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "06e963b0-9adf-4a2c-a8bc-6dc083ab5b44",
+        "Station": "Проспект Мира",
+        "global_id": 58702217
+      },
+      "Number": 233,
+      "global_id": 58702217
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Красносельский район",
+        "ID": 94,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "96a2028b-433e-4294-9fde-8c31dc477ea7",
+        "Station": "Сухаревская",
+        "global_id": 58702218
+      },
+      "Number": 234,
+      "global_id": 58702218
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Красносельский район",
+        "ID": 7,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "9416f5f9-4e04-4cc9-80dc-acfe09099368",
+        "Station": "Красные ворота",
+        "global_id": 58702220
+      },
+      "Number": 235,
+      "global_id": 58702220
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Печатники",
+        "ID": 171,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": {
+          "global_id": 2372331630,
+          "value": "Печатники"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 2370945789,
+          "value": "Печатники"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "801eda6f-4907-4901-b7ec-feb5d8e27abe",
+        "Station": "Печатники",
+        "global_id": 58702221
+      },
+      "Number": 236,
+      "global_id": 58702221
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Рязанский район",
+        "ID": 127,
+        "Line": "Таганско-Краснопресненская линия",
+        "MCDStation": {
+          "global_id": 2608949019,
+          "value": "Вешняки"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155448,
+          "value": "Вешняки"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "ec9b89df-ea15-4c19-9fac-de1b226e742e",
+        "Station": "Рязанский проспект",
+        "global_id": 58702223
+      },
+      "Number": 237,
+      "global_id": 58702223
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Таганский район",
+        "ID": 167,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": {
+          "global_id": 1059234781,
+          "value": "Москва-Товарная"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "7740af0e-fecb-44aa-9c09-c466f3fe37ed",
+        "Station": "Римская",
+        "global_id": 58702224
+      },
+      "Number": 238,
+      "global_id": 58702224
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 71,
+        "Line": "Филёвская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "348337a1-5d33-42f6-a32d-204cb8fb18d8",
+        "Station": "Александровский сад",
+        "global_id": 58702225
+      },
+      "Number": 239,
+      "global_id": 58702225
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "Донской район",
+        "ID": 100,
+        "Line": "Калужско-Рижская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "3f1d927b-3bee-4d33-8dfa-c1997cfd2e93",
+        "Station": "Ленинский проспект",
+        "global_id": 58702226
+      },
+      "Number": 240,
+      "global_id": 58702226
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "Тверской район",
+        "ID": 147,
+        "Line": "Серпуховско-Тимирязевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "e7c12bc3-4213-45f7-9e6f-fdfd4b70ec2d",
+        "Station": "Чеховская",
+        "global_id": 58702227
+      },
+      "Number": 241,
+      "global_id": 58702227
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Печатники",
+        "ID": 254,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": {
+          "global_id": 2372331630,
+          "value": "Печатники"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 2370945789,
+          "value": "Печатники"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "33963600-f1ff-4ca9-988c-b288cb82c54a",
+        "Station": "Печатники",
+        "global_id": 58702228
+      },
+      "Number": 242,
+      "global_id": 58702228
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Гольяново",
+        "ID": 40,
+        "Line": "Арбатско-Покровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "853a7c2b-9bd2-4cc7-9c27-7b19fc0ebb15",
+        "Station": "Щёлковская",
+        "global_id": 58702229
+      },
+      "Number": 243,
+      "global_id": 58702229
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Ховрино",
+        "ID": 199,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": {
+          "global_id": 2608946046,
+          "value": "Ховрино"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155434,
+          "value": "Ховрино"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "ebe26256-e25b-4abb-83b0-dcd4f7950ee9",
+        "Station": "Ховрино",
+        "global_id": 58702230
+      },
+      "Number": 244,
+      "global_id": 58702230
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508985132,
+          "value": "Тестовская"
+        },
+        "District": "Пресненский район",
+        "ID": 284,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": {
+          "global_id": 1058903381,
+          "value": "Тестовская (Москва-Сити)"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155494,
+          "value": "Тестовская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "a99e60e1-0246-4311-9d33-bcbbf7a6a287",
+        "Station": "Шелепиха",
+        "global_id": 277904735
+      },
+      "Number": 245,
+      "global_id": 277904735
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "Гагаринский район",
+        "ID": 288,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "7fb45303-9ffd-4ab1-9df5-906f49cc7c67",
+        "Station": "Площадь Гагарина",
+        "global_id": 277904736
+      },
+      "Number": 246,
+      "global_id": 277904736
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Коптево",
+        "ID": 280,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": {
+          "global_id": 2608946727,
+          "value": "Лихоборы"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155537,
+          "value": "Лихоборы"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "e151d494-00ad-442a-8007-1638687275db",
+        "Station": "Лихоборы",
+        "global_id": 277904737
+      },
+      "Number": 247,
+      "global_id": 277904737
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "Даниловский район",
+        "ID": 292,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "87b76dfe-afcc-4f3c-978b-5d14d38db094",
+        "Station": "Автозаводская",
+        "global_id": 277904738
+      },
+      "Number": 248,
+      "global_id": 277904738
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Соколиная Гора",
+        "ID": 271,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "03469a6f-d660-4ddb-ae1e-42d0062c3002",
+        "Station": "Шоссе Энтузиастов",
+        "global_id": 277904739
+      },
+      "Number": 249,
+      "global_id": 277904739
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "Хорошёвский район",
+        "ID": 283,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "ac02195b-cd81-4f05-8db2-65d66f0690e7",
+        "Station": "Хорошёво",
+        "global_id": 277904740
+      },
+      "Number": 250,
+      "global_id": 277904740
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Соколиная Гора",
+        "ID": 296,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "d5c2a808-db16-4b51-b9bd-29029942b101",
+        "Station": "Соколиная Гора",
+        "global_id": 277904741
+      },
+      "Number": 251,
+      "global_id": 277904741
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Преображенское",
+        "ID": 273,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": {
+          "global_id": 1124877069,
+          "value": "Восточный"
+        },
+        "RouteIcon": "f6297d82-8f6b-4c4b-99ff-f4ec14dc0ecf",
+        "Station": "Локомотив",
+        "global_id": 277904742
+      },
+      "Number": 252,
+      "global_id": 277904742
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Дорогомилово",
+        "ID": 286,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": {
+          "global_id": 2616703635,
+          "value": "Кутузовская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 2616728372,
+          "value": "Кутузовская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "bba609ad-c38c-4e1e-9412-18b2229133fc",
+        "Station": "Кутузовская",
+        "global_id": 277904743
+      },
+      "Number": 253,
+      "global_id": 277904743
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "Войковский район",
+        "ID": 281,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "9d778471-efe6-4376-bd96-7e7c16d31365",
+        "Station": "Балтийская",
+        "global_id": 277904744
+      },
+      "Number": 254,
+      "global_id": 277904744
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Марфино",
+        "ID": 278,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "748bb51d-12fd-4ea6-99be-8c1910a400d7",
+        "Station": "Владыкино",
+        "global_id": 277904745
+      },
+      "Number": 255,
+      "global_id": 277904745
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Печатники",
+        "ID": 293,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "2226faa5-8f35-42b2-b8a7-b2bb753e13fb",
+        "Station": "Угрешская",
+        "global_id": 277904746
+      },
+      "Number": 256,
+      "global_id": 277904746
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Свиблово",
+        "ID": 277,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "71bc0f63-0405-4275-987d-e5c65077e775",
+        "Station": "Ботанический сад",
+        "global_id": 277904747
+      },
+      "Number": 257,
+      "global_id": 277904747
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Перово",
+        "ID": 270,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": {
+          "global_id": 2608948202,
+          "value": "Андроновка"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155444,
+          "value": "Андроновка"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "c8814ee0-88f4-49ca-aeb3-43f2e494072c",
+        "Station": "Андроновка",
+        "global_id": 277904748
+      },
+      "Number": 258,
+      "global_id": 277904748
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Южнопортовый район",
+        "ID": 297,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "26e18034-630f-4841-8403-69582324ff96",
+        "Station": "Дубровка",
+        "global_id": 277904749
+      },
+      "Number": 259,
+      "global_id": 277904749
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Соколиная Гора",
+        "ID": 272,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "70d8de2e-2fd9-4424-896c-830b97f4c75e",
+        "Station": "Измайлово",
+        "global_id": 277904750
+      },
+      "Number": 260,
+      "global_id": 277904750
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хамовники",
+        "ID": 287,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "d6989220-9c6f-4f27-ae0e-316bf5862826",
+        "Station": "Лужники",
+        "global_id": 277904751
+      },
+      "Number": 261,
+      "global_id": 277904751
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Нижегородский район",
+        "ID": 295,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": {
+          "global_id": 2616714661,
+          "value": "Нижегородская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155557,
+          "value": "Нижегородская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "8f05ce28-36e4-4a30-aaa2-520b893f3657",
+        "Station": "Нижегородская",
+        "global_id": 277904752
+      },
+      "Number": 262,
+      "global_id": 277904752
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "Нижегородский район",
+        "ID": 294,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": {
+          "global_id": 1059235164,
+          "value": "Новохохловская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "ff2d0e11-aaf5-4183-a98f-c5ff2d2f6e41",
+        "Station": "Новохохловская",
+        "global_id": 277904753
+      },
+      "Number": 263,
+      "global_id": 277904753
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "Даниловский район",
+        "ID": 291,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "bab046e4-4e3f-4a36-ab68-cc4a5b1b72a3",
+        "Station": "ЗИЛ",
+        "global_id": 277904754
+      },
+      "Number": 264,
+      "global_id": 277904754
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508979796,
+          "value": "Верхние Котлы"
+        },
+        "District": "Нагорный район",
+        "ID": 290,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155488,
+          "value": "Верхние Котлы"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "5bfb9798-254f-440c-8f09-99cf062c58f5",
+        "Station": "Верхние Котлы",
+        "global_id": 277904755
+      },
+      "Number": 265,
+      "global_id": 277904755
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Богородское",
+        "ID": 275,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "92665902-c875-461c-b18f-adaeadf111c3",
+        "Station": "Белокаменная",
+        "global_id": 277904756
+      },
+      "Number": 266,
+      "global_id": 277904756
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Ростокино",
+        "ID": 276,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155477,
+          "value": "Ростокино"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "c649f73f-880f-4f73-9048-41b421a231b4",
+        "Station": "Ростокино",
+        "global_id": 277904757
+      },
+      "Number": 267,
+      "global_id": 277904757
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508985132,
+          "value": "Тестовская"
+        },
+        "District": "Пресненский район",
+        "ID": 285,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": {
+          "global_id": 1058903381,
+          "value": "Тестовская (Москва-Сити)"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155494,
+          "value": "Тестовская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "40be0a81-3e08-4718-97db-18e0050676f1",
+        "Station": "Москва-Сити",
+        "global_id": 277904758
+      },
+      "Number": 268,
+      "global_id": 277904758
+    },
+    {
+      "Cells": {
+        "AdmArea": "Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Богородское",
+        "ID": 274,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "f4905b63-8ba4-40ff-884a-8df6533bc21a",
+        "Station": "Бульвар Рокоссовского",
+        "global_id": 277904759
+      },
+      "Number": 269,
+      "global_id": 277904759
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Сокол",
+        "ID": 282,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": {
+          "global_id": 1058985425,
+          "value": "Стрешнево"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155400,
+          "value": "Стрешнево"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "1feb3e8d-15c9-4e1a-903f-1c12afc33989",
+        "Station": "Стрешнево",
+        "global_id": 277904760
+      },
+      "Number": 270,
+      "global_id": 277904760
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "Донской район",
+        "ID": 289,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "ba3046ad-8d34-423a-a4cb-6c7a38ca5d60",
+        "Station": "Крымская",
+        "global_id": 277904761
+      },
+      "Number": 271,
+      "global_id": 277904761
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508983290,
+          "value": "Окружная"
+        },
+        "District": "Тимирязевский район",
+        "ID": 279,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": {
+          "global_id": 1058907212,
+          "value": "Окружная"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132046990,
+          "value": "Окружная"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "34e889b1-d215-46d9-85ba-4f828870733e",
+        "Station": "Окружная",
+        "global_id": 277904762
+      },
+      "Number": 272,
+      "global_id": 277904762
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Аэропорт",
+        "ID": 298,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "c02f7f76-5460-42a1-b16f-2a95496e1b18",
+        "Station": "Петровский парк",
+        "global_id": 696737361
+      },
+      "Number": 273,
+      "global_id": 696737361
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "Хорошёвский район",
+        "ID": 299,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "4329dcc2-9b74-4ff2-b356-b18281c6c18d",
+        "Station": "ЦСКА",
+        "global_id": 696742167
+      },
+      "Number": 274,
+      "global_id": 696742167
+    },
+    {
+      "Cells": {
+        "AdmArea": "Центральный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508985132,
+          "value": "Тестовская"
+        },
+        "District": "Пресненский район",
+        "ID": 300,
+        "Line": "Рублёво-Архангельская линия",
+        "MCDStation": {
+          "global_id": 1058903381,
+          "value": "Тестовская (Москва-Сити)"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155494,
+          "value": "Тестовская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "fcb721d7-b0ee-4d2c-9718-1366ebda7465",
+        "Station": "Шелепиха",
+        "global_id": 696749112
+      },
+      "Number": 275,
+      "global_id": 696749112
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Очаково-Матвеевское",
+        "ID": 301,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "5cbfe56a-5b95-4fdb-892b-b533bae9ebd2",
+        "Station": "Озёрная",
+        "global_id": 886123736
+      },
+      "Number": 276,
+      "global_id": 886123736
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Солнцево",
+        "ID": 302,
+        "Line": "Солнцевская линия",
+        "MCDStation": {
+          "global_id": 2616192337,
+          "value": "Солнечная"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155463,
+          "value": "Солнечная"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "535fede4-ee86-47b5-859e-79a8e76ffaab",
+        "Station": "Говорово",
+        "global_id": 886123738
+      },
+      "Number": 277,
+      "global_id": 886123738
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Левобережный",
+        "ID": 303,
+        "Line": "Замоскворецкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "e4608a44-e02f-4e2b-a321-5a046fc40daf",
+        "Station": "Беломорская",
+        "global_id": 904474367
+      },
+      "Number": 278,
+      "global_id": 904474367
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хорошёво-Мнёвники",
+        "ID": 304,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "d593da98-5c0e-40db-888b-1d3c2b07fa5e",
+        "Station": "Зорге",
+        "global_id": 905932318
+      },
+      "Number": 279,
+      "global_id": 905932318
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Щукино",
+        "ID": 305,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "05313f5a-f95e-47b3-826c-9154985a3eff",
+        "Station": "Панфиловская",
+        "global_id": 905932372
+      },
+      "Number": 280,
+      "global_id": 905932372
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Коптево",
+        "ID": 306,
+        "Line": "Московское центральное кольцо",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "c435677d-8b51-4ece-8325-d7de22a20f30",
+        "Station": "Коптево",
+        "global_id": 905932373
+      },
+      "Number": 281,
+      "global_id": 905932373
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": {
+          "global_id": 1508984420,
+          "value": "Савёловская"
+        },
+        "District": "Савёловский район",
+        "ID": 307,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": {
+          "global_id": 2616710298,
+          "value": "Савёловская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 2616731932,
+          "value": "Савёловская"
+        },
+        "RailwayTerminal": {
+          "global_id": 1058615229,
+          "value": "Савёловский"
+        },
+        "RouteIcon": "a86c8e68-9a9c-4f57-8133-228c41d4d56b",
+        "Station": "Савёловская",
+        "global_id": 906044097
+      },
+      "Number": 282,
+      "global_id": 906044097
+    },
+    {
+      "Cells": {
+        "AdmArea": "Новомосковский административный округ",
+        "AeroexpressStation": null,
+        "District": "Филимонковский район",
+        "ID": 308,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "3afe938b-6dbb-4073-b2e4-211f030970e7",
+        "Station": "Филатов луг",
+        "global_id": 930063626
+      },
+      "Number": 283,
+      "global_id": 930063626
+    },
+    {
+      "Cells": {
+        "AdmArea": "Новомосковский административный округ",
+        "AeroexpressStation": null,
+        "District": "район Коммунарка",
+        "ID": 309,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "4d0a8946-b34c-4fa9-8c6e-ae02aa085100",
+        "Station": "Прокшино",
+        "global_id": 930063627
+      },
+      "Number": 284,
+      "global_id": 930063627
+    },
+    {
+      "Cells": {
+        "AdmArea": "Новомосковский административный округ",
+        "AeroexpressStation": null,
+        "District": "район Коммунарка",
+        "ID": 310,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "14d60d0b-6305-4364-8c94-22605fafa61c",
+        "Station": "Ольховая",
+        "global_id": 930063628
+      },
+      "Number": 285,
+      "global_id": 930063628
+    },
+    {
+      "Cells": {
+        "AdmArea": "Новомосковский административный округ",
+        "AeroexpressStation": null,
+        "District": "район Коммунарка",
+        "ID": 311,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "a537c5bc-2897-432a-a612-80d654601406",
+        "Station": "Новомосковская",
+        "global_id": 930063629
+      },
+      "Number": 286,
+      "global_id": 930063629
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Лефортово",
+        "ID": 315,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "55a8c5e2-b25c-4500-a136-72b073f3237a",
+        "Station": "Лефортово",
+        "global_id": 1045820903
+      },
+      "Number": 287,
+      "global_id": 1045820903
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Зюзино",
+        "ID": 312,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "5e2427c5-9df4-42c8-88ed-ff7d64877b1d",
+        "Station": "Зюзино",
+        "global_id": 1045820911
+      },
+      "Number": 288,
+      "global_id": 1045820911
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хорошёво-Мнёвники",
+        "ID": 316,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "5b88da19-ee94-4b19-8834-33b5a27f4ff6",
+        "Station": "Народное Ополчение",
+        "global_id": 1103704696
+      },
+      "Number": 289,
+      "global_id": 1103704696
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "Можайский район",
+        "ID": 318,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "d12bbeaf-ae5a-43d5-9e9f-60c5b70bb9ef",
+        "Station": "Давыдково",
+        "global_id": 1266781625
+      },
+      "Number": 290,
+      "global_id": 1266781625
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Очаково-Матвеевское",
+        "ID": 324,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": {
+          "global_id": 2616700783,
+          "value": "Аминьевская"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1272850193,
+          "value": "Аминьевская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "cda89fcd-4c82-4010-8afd-f1249d935c81",
+        "Station": "Аминьевская",
+        "global_id": 1266781654
+      },
+      "Number": 291,
+      "global_id": 1266781654
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "Обручевский район",
+        "ID": 320,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "08416400-b3d7-46ac-bc1a-8e83dab52351",
+        "Station": "Новаторская",
+        "global_id": 1266781655
+      },
+      "Number": 292,
+      "global_id": 1266781655
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Москворечье-Сабурово",
+        "ID": 321,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 1132155586,
+          "value": "Варшавская"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "1c4916d2-9d3d-4466-8414-9e6c39f7ab86",
+        "Station": "Варшавская",
+        "global_id": 2373307655
+      },
+      "Number": 293,
+      "global_id": 2373307655
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Марьина Роща",
+        "ID": 322,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": {
+          "global_id": 2616711070,
+          "value": "Марьина Роща"
+        },
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 2616732060,
+          "value": "Марьина Роща"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "6c915fc1-b147-48ae-80b0-95e399c5ad00",
+        "Station": "Марьина Роща",
+        "global_id": 2536249332
+      },
+      "Number": 294,
+      "global_id": 2536249332
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Нагатинский Затон",
+        "ID": 323,
+        "Line": "Большая кольцевая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "c151022e-21e6-430b-924e-c4a294b60092",
+        "Station": "Кленовый бульвар",
+        "global_id": 2536249481
+      },
+      "Number": 295,
+      "global_id": 2536249481
+    },
+    {
+      "Cells": {
+        "AdmArea": "Новомосковский административный округ",
+        "AeroexpressStation": null,
+        "District": "район Внуково",
+        "ID": 328,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "c610ded4-1f76-4e47-b7df-a57f52b1b078",
+        "Station": "Пыхтино",
+        "global_id": 2615650327
+      },
+      "Number": 296,
+      "global_id": 2615650327
+    },
+    {
+      "Cells": {
+        "AdmArea": "Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Солнцево",
+        "ID": 325,
+        "Line": "Солнцевская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": {
+          "global_id": 2608387310,
+          "value": "Аэропорт"
+        },
+        "RailwayTerminal": null,
+        "RouteIcon": "f704170d-7962-419f-884f-c6ac728e3957",
+        "Station": "Аэропорт Внуково",
+        "global_id": 2615650424
+      },
+      "Number": 297,
+      "global_id": 2615650424
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Восточное Дегунино",
+        "ID": 326,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "5c6dbc02-d130-4d83-b214-9bcfb5cef96e",
+        "Station": "Яхромская",
+        "global_id": 2615990671
+      },
+      "Number": 298,
+      "global_id": 2615990671
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Восточный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Северный",
+        "ID": 327,
+        "Line": "Люблинско-Дмитровская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "52c7ded9-4202-4f9d-b98c-f74e6ddbbf0a",
+        "Station": "Физтех",
+        "global_id": 2615990718
+      },
+      "Number": 299,
+      "global_id": 2615990718
+    },
+    {
+      "Cells": {
+        "AdmArea": "Новомосковский административный округ",
+        "AeroexpressStation": null,
+        "District": "район Коммунарка",
+        "ID": 329,
+        "Line": "Сокольническая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "e7ad45b7-59a4-4086-8314-458eb364daa2",
+        "Station": "Потапово",
+        "global_id": 2697531570
+      },
+      "Number": 300,
+      "global_id": 2697531570
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "Обручевский район",
+        "ID": 330,
+        "Line": "Троицкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "da4a0ed3-1ac6-4ef4-9687-b8b00dec87a5",
+        "Station": "Новаторская",
+        "global_id": 2699225578
+      },
+      "Number": 301,
+      "global_id": 2699225578
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "Обручевский район",
+        "ID": 331,
+        "Line": "Троицкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "1dfd2654-ac8b-4069-ab3c-94ea330b11c5",
+        "Station": "Университет Дружбы Народов",
+        "global_id": 2699225589
+      },
+      "Number": 302,
+      "global_id": 2699225589
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Тёплый Стан",
+        "ID": 332,
+        "Line": "Троицкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "d45db608-7090-44d2-9d55-bfa832b79fa5",
+        "Station": "Генерала Тюленева",
+        "global_id": 2699225592
+      },
+      "Number": 303,
+      "global_id": 2699225592
+    },
+    {
+      "Cells": {
+        "AdmArea": "Новомосковский административный округ",
+        "AeroexpressStation": null,
+        "District": "район Коммунарка",
+        "ID": 333,
+        "Line": "Троицкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "2391a26e-3b5e-44bb-bcf1-fc35b471fd14",
+        "Station": "Тютчевская",
+        "global_id": 2699225595
+      },
+      "Number": 304,
+      "global_id": 2699225595
+    },
+    {
+      "Cells": {
+        "AdmArea": "Новомосковский административный округ",
+        "AeroexpressStation": null,
+        "District": "район Коммунарка",
+        "ID": 334,
+        "Line": "Троицкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "004ebee1-004c-4f03-b4ce-81d690b6bdc9",
+        "Station": "Коммунарка",
+        "global_id": 2721603336
+      },
+      "Number": 305,
+      "global_id": 2721603336
+    },
+    {
+      "Cells": {
+        "AdmArea": "Новомосковский административный округ",
+        "AeroexpressStation": null,
+        "District": "район Коммунарка",
+        "ID": 335,
+        "Line": "Троицкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "c89f5478-99b8-4b2a-8533-fd2bee74d169",
+        "Station": "Корниловская",
+        "global_id": 2721603408
+      },
+      "Number": 306,
+      "global_id": 2721603408
+    },
+    {
+      "Cells": {
+        "AdmArea": "Новомосковский административный округ",
+        "AeroexpressStation": null,
+        "District": "район Коммунарка",
+        "ID": 336,
+        "Line": "Троицкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "9e450eb6-2ed3-436e-9526-7633330441ab",
+        "Station": "Новомосковская",
+        "global_id": 2722038943
+      },
+      "Number": 307,
+      "global_id": 2722038943
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "Гагаринский район",
+        "ID": 337,
+        "Line": "Троицкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "0b6943dd-96bc-47a4-a5f7-b9176ced6537",
+        "Station": "Вавиловская",
+        "global_id": 2801754430
+      },
+      "Number": 308,
+      "global_id": 2801754430
+    },
+    {
+      "Cells": {
+        "AdmArea": "Юго-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "Академический район",
+        "ID": 338,
+        "Line": "Троицкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "22ba46bc-f907-47de-9329-98118687ecd8",
+        "Station": "Академическая",
+        "global_id": 2801754457
+      },
+      "Number": 309,
+      "global_id": 2801754457
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "Донской район",
+        "ID": 339,
+        "Line": "Троицкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "f8eac2cf-6d13-4742-a321-bfe90da6be0a",
+        "Station": "Крымская",
+        "global_id": 2801754495
+      },
+      "Number": 310,
+      "global_id": 2801754495
+    },
+    {
+      "Cells": {
+        "AdmArea": "Южный административный округ",
+        "AeroexpressStation": null,
+        "District": "Даниловский район",
+        "ID": 340,
+        "Line": "Троицкая линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "68c962ba-e693-42b1-b26d-7b58817650b9",
+        "Station": "ЗИЛ",
+        "global_id": 2801754511
+      },
+      "Number": 311,
+      "global_id": 2801754511
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хорошёво-Мнёвники",
+        "ID": 341,
+        "Line": "Рублёво-Архангельская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "dffe2153-516c-44d6-a626-d5180ee94621",
+        "Station": "Звенигородская",
+        "global_id": 5111876818
+      },
+      "Number": 312,
+      "global_id": 5111876818
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хорошёво-Мнёвники",
+        "ID": 342,
+        "Line": "Рублёво-Архангельская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "459c02be-ee97-4556-9f66-06a992ba7fea",
+        "Station": "Народное Ополчение",
+        "global_id": 5111876871
+      },
+      "Number": 313,
+      "global_id": 5111876871
+    },
+    {
+      "Cells": {
+        "AdmArea": "Северо-Западный административный округ",
+        "AeroexpressStation": null,
+        "District": "район Хорошёво-Мнёвники",
+        "ID": 343,
+        "Line": "Рублёво-Архангельская линия",
+        "MCDStation": null,
+        "ObjectStatus": "действует",
+        "RailwayStation": null,
+        "RailwayTerminal": null,
+        "RouteIcon": "2c2f3d7e-7980-4360-825a-d4fd84a8d4ba",
+        "Station": "Бульвар Генерала Карбышева",
+        "global_id": 5111876874
+      },
+      "Number": 314,
+      "global_id": 5111876874
+    }
+  ],
+  "versionDate": "08.09.2026 15:00:27",
+  "versionNumber": "4.2"
+}

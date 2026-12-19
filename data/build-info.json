@@ -1,0 +1,195 @@
+{
+  "aliasesApplied": [
+    {
+      "donor": {
+        "line": "Арбатско-Покровская линия",
+        "station": "Площадь Революции"
+      },
+      "line": "Замоскворецкая линия",
+      "station": "Театральная",
+      "via": "mos.ru:63026"
+    },
+    {
+      "donor": {
+        "line": "Калининская линия",
+        "station": "Третьяковская"
+      },
+      "line": "Калужско-Рижская линия",
+      "station": "Третьяковская",
+      "via": "mos.ru:63026"
+    },
+    {
+      "donor": {
+        "line": "Арбатско-Покровская линия",
+        "station": "Киевская"
+      },
+      "line": "Филёвская линия",
+      "station": "Киевская",
+      "via": "mos.ru:63026"
+    },
+    {
+      "donor": {
+        "line": "Серпуховско-Тимирязевская линия",
+        "station": "Бульвар Дмитрия Донского"
+      },
+      "line": "Бутовская линия",
+      "station": "Улица Старокачаловская",
+      "via": "mos.ru:63026"
+    }
+  ],
+  "branchConfigProblems": [],
+  "config": {
+    "branchLines": 2,
+    "lineColors": 18,
+    "orderMaxStepM": 5500,
+    "orderMaxStepRatio": 2.6,
+    "rings": [
+      "5",
+      "11",
+      "14"
+    ],
+    "stationAliases": 0,
+    "transferRadiusM": 400,
+    "wideSpreadM": 1200
+  },
+  "counts": {
+    "linePaths": 19,
+    "lines": 18,
+    "linesWithColor": 17,
+    "nodes": 228,
+    "orderedMemberships": 312,
+    "stations": 314,
+    "stationsWithCoords": 309,
+    "transferNodes": 64,
+    "vestibuleGroups": 305,
+    "vestibulePoints": 1177
+  },
+  "datasets": {
+    "624": {
+      "caption": "Входы и выходы вестибюлей станций Московского метрополитена",
+      "itemsCount": 1177,
+      "rows": 1177,
+      "versionDate": "04.12.2026 18:00:25",
+      "versionNumber": "6.11"
+    },
+    "1488": {
+      "caption": "Станции Московского метрополитена",
+      "itemsCount": 314,
+      "rows": 314,
+      "versionDate": "08.09.2026 15:00:27",
+      "versionNumber": "4.2"
+    },
+    "2278": {
+      "caption": "Линии Московского метрополитена",
+      "itemsCount": 18,
+      "rows": 18,
+      "versionDate": "08.09.2026 12:00:23",
+      "versionNumber": "5.2"
+    },
+    "63026": {
+      "caption": "Станции Московского метрополитена, не имеющие собственных входов и выходов",
+      "itemsCount": 10,
+      "rows": 10,
+      "versionDate": "09.02.2026 18:49:23",
+      "versionNumber": "1.50"
+    }
+  },
+  "generatedAt": "2026-12-19T18:25:35.819Z",
+  "nodeReview": [],
+  "orderReview": [
+    {
+      "closingEdgeM": null,
+      "id": "2-alma-atinckaya",
+      "maxStepM": 6190,
+      "medianStepM": 6190,
+      "orderSource": "config"
+    },
+    {
+      "closingEdgeM": null,
+      "id": "3",
+      "maxStepM": 5262,
+      "medianStepM": 1837,
+      "orderSource": "derived"
+    }
+  ],
+  "sameNameMerges": [
+    {
+      "minDistanceM": 414,
+      "name": "автозаводская",
+      "stationGlobalIds": [
+        58701993,
+        277904738
+      ],
+      "transferRadiusM": 400
+    },
+    {
+      "minDistanceM": 645,
+      "name": "дубровка",
+      "stationGlobalIds": [
+        58702160,
+        277904749
+      ],
+      "transferRadiusM": 400
+    },
+    {
+      "minDistanceM": 472,
+      "name": "зил",
+      "stationGlobalIds": [
+        277904754,
+        2801754511
+      ],
+      "transferRadiusM": 400
+    },
+    {
+      "minDistanceM": 446,
+      "name": "марьинароща",
+      "stationGlobalIds": [
+        58702105,
+        2536249332
+      ],
+      "transferRadiusM": 400
+    }
+  ],
+  "splitNames": [],
+  "suspiciousCoords": [],
+  "unknownLineColors": [],
+  "unknownLines": [],
+  "unmatched": [
+    {
+      "inDataset63026": false,
+      "line": "Солнцевская линия",
+      "lineNumber": "8А",
+      "objectStatus": "строится",
+      "station": "Плющиха"
+    },
+    {
+      "inDataset63026": false,
+      "line": "Солнцевская линия",
+      "lineNumber": "8А",
+      "objectStatus": "строится",
+      "station": "Дорогомиловская"
+    },
+    {
+      "inDataset63026": false,
+      "line": "Солнцевская линия",
+      "lineNumber": "8А",
+      "objectStatus": "строится",
+      "station": "Третьяковская"
+    },
+    {
+      "inDataset63026": false,
+      "line": "Кольцевая линия",
+      "lineNumber": "5",
+      "objectStatus": "строится",
+      "station": "Суворовская"
+    },
+    {
+      "inDataset63026": false,
+      "line": "Солнцевская линия",
+      "lineNumber": "8А",
+      "objectStatus": "строится",
+      "station": "Волхонка"
+    }
+  ],
+  "wideSpreads": []
+}

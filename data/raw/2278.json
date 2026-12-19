@@ -1,0 +1,214 @@
+{
+  "caption": "Линии Московского метрополитена",
+  "columns": [
+    {
+      "name": "global_id",
+      "type": "INTEGER"
+    },
+    {
+      "name": "signature_date",
+      "type": "DATE"
+    },
+    {
+      "name": "Line",
+      "type": "STRING"
+    },
+    {
+      "name": "LineNumber",
+      "type": "STRING"
+    },
+    {
+      "name": "Status",
+      "type": "DICTIONARY"
+    }
+  ],
+  "containsGeodata": false,
+  "datasetId": 2278,
+  "fetchedAt": "2026-12-18T22:09:27.609Z",
+  "itemsCount": 18,
+  "role": "lines",
+  "rows": [
+    {
+      "Cells": {
+        "Line": "Сокольническая линия",
+        "LineNumber": "1",
+        "Status": "действует",
+        "global_id": 62921363
+      },
+      "Number": 1,
+      "global_id": 62921363
+    },
+    {
+      "Cells": {
+        "Line": "Замоскворецкая линия",
+        "LineNumber": "2",
+        "Status": "действует",
+        "global_id": 62921364
+      },
+      "Number": 2,
+      "global_id": 62921364
+    },
+    {
+      "Cells": {
+        "Line": "Арбатско-Покровская линия",
+        "LineNumber": "3",
+        "Status": "действует",
+        "global_id": 62921365
+      },
+      "Number": 3,
+      "global_id": 62921365
+    },
+    {
+      "Cells": {
+        "Line": "Филёвская линия",
+        "LineNumber": "4",
+        "Status": "действует",
+        "global_id": 62921366
+      },
+      "Number": 4,
+      "global_id": 62921366
+    },
+    {
+      "Cells": {
+        "Line": "Кольцевая линия",
+        "LineNumber": "5",
+        "Status": "действует",
+        "global_id": 62921367
+      },
+      "Number": 5,
+      "global_id": 62921367
+    },
+    {
+      "Cells": {
+        "Line": "Калужско-Рижская линия",
+        "LineNumber": "6",
+        "Status": "действует",
+        "global_id": 62921368
+      },
+      "Number": 6,
+      "global_id": 62921368
+    },
+    {
+      "Cells": {
+        "Line": "Таганско-Краснопресненская линия",
+        "LineNumber": "7",
+        "Status": "действует",
+        "global_id": 62921369
+      },
+      "Number": 7,
+      "global_id": 62921369
+    },
+    {
+      "Cells": {
+        "Line": "Калининская линия",
+        "LineNumber": "8",
+        "Status": "действует",
+        "global_id": 62921370
+      },
+      "Number": 8,
+      "global_id": 62921370
+    },
+    {
+      "Cells": {
+        "Line": "Серпуховско-Тимирязевская линия",
+        "LineNumber": "9",
+        "Status": "действует",
+        "global_id": 62921371
+      },
+      "Number": 9,
+      "global_id": 62921371
+    },
+    {
+      "Cells": {
+        "Line": "Люблинско-Дмитровская линия",
+        "LineNumber": "10",
+        "Status": "действует",
+        "global_id": 62921372
+      },
+      "Number": 10,
+      "global_id": 62921372
+    },
+    {
+      "Cells": {
+        "Line": "Бутовская линия",
+        "LineNumber": "12",
+        "Status": "действует",
+        "global_id": 62921374
+      },
+      "Number": 11,
+      "global_id": 62921374
+    },
+    {
+      "Cells": {
+        "Line": "Солнцевская линия",
+        "LineNumber": "8А",
+        "Status": "действует",
+        "global_id": 62921376
+      },
+      "Number": 12,
+      "global_id": 62921376
+    },
+    {
+      "Cells": {
+        "Line": "Некрасовская линия",
+        "LineNumber": "15",
+        "Status": "действует",
+        "global_id": 62921377
+      },
+      "Number": 13,
+      "global_id": 62921377
+    },
+    {
+      "Cells": {
+        "Line": "Большая кольцевая линия",
+        "LineNumber": "11",
+        "Status": "действует",
+        "global_id": 62921378
+      },
+      "Number": 14,
+      "global_id": 62921378
+    },
+    {
+      "Cells": {
+        "Line": "Московское центральное кольцо",
+        "LineNumber": "14",
+        "Status": "действует",
+        "global_id": 277904734
+      },
+      "Number": 15,
+      "global_id": 277904734
+    },
+    {
+      "Cells": {
+        "Line": "Троицкая линия",
+        "LineNumber": "16",
+        "Status": "действует",
+        "global_id": 2696943201
+      },
+      "Number": 16,
+      "global_id": 2696943201
+    },
+    {
+      "Cells": {
+        "Line": "Рублёво-Архангельская линия",
+        "LineNumber": "17",
+        "Status": "действует",
+        "global_id": 2696943208
+      },
+      "Number": 17,
+      "global_id": 2696943208
+    },
+    {
+      "Cells": {
+        "Line": "Бирюлёвская линия",
+        "LineNumber": "18",
+        "Status": "строится",
+        "global_id": 2696943209
+      },
+      "Number": 18,
+      "global_id": 2696943209
+    }
+  ],
+  "versionDate": "08.09.2026 12:00:23",
+  "versionNumber": "5.2"
+}

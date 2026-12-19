@@ -1,0 +1,218 @@
+{
+  "caption": "Станции Московского метрополитена, не имеющие собственных входов и выходов",
+  "columns": [
+    {
+      "name": "NameOfStation",
+      "type": "DICTIONARY"
+    },
+    {
+      "name": "Line",
+      "type": "DICTIONARY"
+    },
+    {
+      "name": "StationsCarryingOutEntry_Exit",
+      "type": "CATALOG"
+    },
+    {
+      "name": "global_id",
+      "type": null
+    }
+  ],
+  "containsGeodata": false,
+  "datasetId": 63026,
+  "fetchedAt": "2026-12-18T22:09:28.522Z",
+  "itemsCount": 10,
+  "role": "noOwnEntrances",
+  "rows": [
+    {
+      "Cells": {
+        "Line": "Сокольническая линия",
+        "NameOfStation": "Библиотека имени Ленина",
+        "StationsCarryingOutEntry_Exit": [
+          {
+            "Line": "Филёвская линия",
+            "NameOfStation": "Александровский сад",
+            "global_id": 16,
+            "is_deleted": 0
+          },
+          {
+            "Line": "Серпуховско-Тимирязевская линия",
+            "NameOfStation": "Боровицкая",
+            "global_id": 17,
+            "is_deleted": 0
+          }
+        ],
+        "global_id": 30542953
+      },
+      "Number": 1,
+      "global_id": 30542953
+    },
+    {
+      "Cells": {
+        "Line": "Замоскворецкая линия",
+        "NameOfStation": "Театральная",
+        "StationsCarryingOutEntry_Exit": [
+          {
+            "Line": "Арбатско-Покровская линия",
+            "NameOfStation": "Площадь Революции",
+            "global_id": 18,
+            "is_deleted": 0
+          },
+          {
+            "Line": "Сокольническая линия",
+            "NameOfStation": "Охотный ряд",
+            "global_id": 19,
+            "is_deleted": 0
+          }
+        ],
+        "global_id": 30542955
+      },
+      "Number": 2,
+      "global_id": 30542955
+    },
+    {
+      "Cells": {
+        "Line": "Замоскворецкая линия",
+        "NameOfStation": "Тверская",
+        "StationsCarryingOutEntry_Exit": [
+          {
+            "Line": "Таганско-Краснопресненская линия",
+            "NameOfStation": "Пушкинская",
+            "global_id": 21,
+            "is_deleted": 0
+          }
+        ],
+        "global_id": 30542957
+      },
+      "Number": 3,
+      "global_id": 30542957
+    },
+    {
+      "Cells": {
+        "Line": "Филёвская линия",
+        "NameOfStation": "Киевская",
+        "StationsCarryingOutEntry_Exit": [
+          {
+            "Line": "Арбатско-Покровская линия",
+            "NameOfStation": "Киевская",
+            "global_id": 23,
+            "is_deleted": 0
+          },
+          {
+            "Line": "Кольцевая линия",
+            "NameOfStation": "Киевская",
+            "global_id": 24,
+            "is_deleted": 0
+          }
+        ],
+        "global_id": 30542960
+      },
+      "Number": 4,
+      "global_id": 30542960
+    },
+    {
+      "Cells": {
+        "Line": "Таганско-Краснопресненская линия",
+        "NameOfStation": "Китай-город",
+        "StationsCarryingOutEntry_Exit": [
+          {
+            "Line": "Калужско-Рижская линия",
+            "NameOfStation": "Китай-город",
+            "global_id": 25,
+            "is_deleted": 0
+          }
+        ],
+        "global_id": 30542961
+      },
+      "Number": 5,
+      "global_id": 30542961
+    },
+    {
+      "Cells": {
+        "Line": "Калужско-Рижская линия",
+        "NameOfStation": "Третьяковская",
+        "StationsCarryingOutEntry_Exit": [
+          {
+            "Line": "Калининская линия",
+            "NameOfStation": "Третьяковская",
+            "global_id": 26,
+            "is_deleted": 0
+          }
+        ],
+        "global_id": 30542962
+      },
+      "Number": 6,
+      "global_id": 30542962
+    },
+    {
+      "Cells": {
+        "Line": "Бутовская линия",
+        "NameOfStation": "Улица Старокачаловская",
+        "StationsCarryingOutEntry_Exit": [
+          {
+            "Line": "Серпуховско-Тимирязевская линия",
+            "NameOfStation": "Бульвар Дмитрия Донского",
+            "global_id": 28,
+            "is_deleted": 0
+          }
+        ],
+        "global_id": 30542964
+      },
+      "Number": 7,
+      "global_id": 30542964
+    },
+    {
+      "Cells": {
+        "Line": "Серпуховско-Тимирязевская линия",
+        "NameOfStation": "Петровско-Разумовская",
+        "StationsCarryingOutEntry_Exit": [
+          {
+            "Line": "Люблинско-Дмитровская линия",
+            "NameOfStation": "Петровско-Разумовская",
+            "global_id": 29,
+            "is_deleted": 0
+          }
+        ],
+        "global_id": 886766799
+      },
+      "Number": 8,
+      "global_id": 886766799
+    },
+    {
+      "Cells": {
+        "Line": "Замоскворецкая линия",
+        "NameOfStation": "Каширская",
+        "StationsCarryingOutEntry_Exit": [
+          {
+            "Line": "Большая кольцевая линия",
+            "NameOfStation": "Каширская",
+            "global_id": 31,
+            "is_deleted": 0
+          }
+        ],
+        "global_id": 2565539462
+      },
+      "Number": 9,
+      "global_id": 2565539462
+    },
+    {
+      "Cells": {
+        "Line": "Большая кольцевая линия",
+        "NameOfStation": "Нижегородская",
+        "StationsCarryingOutEntry_Exit": [
+          {
+            "Line": "Некрасовская линия",
+            "NameOfStation": "Нижегородская",
+            "global_id": 32,
+            "is_deleted": 0
+          }
+        ],
+        "global_id": 2565539489
+      },
+      "Number": 10,
+      "global_id": 2565539489
+    }
+  ],
+  "versionDate": "09.02.2026 18:49:23",
+  "versionNumber": "1.50"
+}

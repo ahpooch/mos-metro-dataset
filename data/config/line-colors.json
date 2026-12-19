@@ -1,0 +1,23 @@
+{
+  "note": "Line colors are a project constant, not source data: no data.mos.ru dataset contains colors. The RGB values were carried over from the dadata.ru Moscow metro station reference (data.color field) during the source survey on 19.12.2026 and have not changed since: the Moscow Metro color scheme is rarely revised. No color is available in the accessible sources for line 18 (Бирюлёвская, under construction), so it is null. Format: six HEX digits without a leading hash.",
+  "lines": [
+    { "number": "1", "line": "Сокольническая линия", "color": "E42313" },
+    { "number": "2", "line": "Замоскворецкая линия", "color": "4FB04F" },
+    { "number": "3", "line": "Арбатско-Покровская линия", "color": "0072BA" },
+    { "number": "4", "line": "Филёвская линия", "color": "1EBCEF" },
+    { "number": "5", "line": "Кольцевая линия", "color": "915133" },
+    { "number": "6", "line": "Калужско-Рижская линия", "color": "F07E24" },
+    { "number": "7", "line": "Таганско-Краснопресненская линия", "color": "943E90" },
+    { "number": "8", "line": "Калининская линия", "color": "FFCD1C" },
+    { "number": "8А", "line": "Солнцевская линия", "color": "FFCD1C" },
+    { "number": "9", "line": "Серпуховско-Тимирязевская линия", "color": "ADACAC" },
+    { "number": "10", "line": "Люблинско-Дмитровская линия", "color": "BED12C" },
+    { "number": "11", "line": "Большая кольцевая линия", "color": "88CDCF" },
+    { "number": "12", "line": "Бутовская линия", "color": "BAC8E8" },
+    { "number": "14", "line": "Московское центральное кольцо", "color": "F9BCD1" },
+    { "number": "15", "line": "Некрасовская линия", "color": "CC0066" },
+    { "number": "16", "line": "Троицкая линия", "color": "027762" },
+    { "number": "17", "line": "Рублёво-Архангельская линия", "color": "27303F" },
+    { "number": "18", "line": "Бирюлёвская линия", "color": null }
+  ]
+}

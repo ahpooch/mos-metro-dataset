@@ -1,0 +1,17 @@
+{
+  "name": "mos-metro-dataset",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Build a single-version dataset of Moscow Metro stations and lines from apidata.mos.ru",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "update:check": "node scripts/fetch.mjs --check-only",
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "verify:order": "node scripts/verify-order.mjs"
+  }
+}
